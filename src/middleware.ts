@@ -3,6 +3,9 @@ import type { NextRequest } from 'next/server';
 import { jwtVerify } from 'jose';
 
 const secretKey = process.env.JWT_SECRET || 'secret';
+if (!process.env.JWT_SECRET && process.env.NODE_ENV === 'production') {
+  throw new Error('FATAL: JWT_SECRET environment variable is required in production.');
+}
 const key = new TextEncoder().encode(secretKey);
 
 export async function middleware(request: NextRequest) {
