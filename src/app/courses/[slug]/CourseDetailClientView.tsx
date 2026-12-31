@@ -17,6 +17,13 @@ import {
 import Link from 'next/link';
 import AuthorBanner from '@/components/ui/AuthorBanner';
 import CourseUpdatesBanner from '@/components/ui/CourseUpdatesBanner';
+import CourseGuidePanel from '@/components/learn/CourseGuidePanel';
+import courseVideosData from '@/data/courseVideos.json';
+
+const courseVideosMap = courseVideosData as Record<
+  string,
+  Record<string, Array<{ title: string; channel: string; url: string; oembedStatus?: number }>>
+>;
 import { useLanguageStore } from '@/store/useLanguageStore';
 import { useTranslation } from '@/lib/translations';
 
@@ -293,7 +300,7 @@ export default function CourseDetailClientView({ course }: { course: any }) {
           {course.resources.length > 0 && (
             <Card>
               <h3 style={{ fontSize: '1.1rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                <Video size={18} color="var(--accent-danger)" /> Reference Resources ({course.resources.length})
+                <Video size={18} color="var(--accent-danger)" /> Reference Resources ({course.resources.length}) <Badge variant="warning">{t('resourcesOnlineOnly')}</Badge>
               </h3>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem', maxHeight: '400px', overflowY: 'auto' }}>
                 {course.resources.map((res: any) => (
@@ -332,6 +339,51 @@ export default function CourseDetailClientView({ course }: { course: any }) {
           )}
         </aside>
       </div>
+
+      <CourseGuidePanel slug={course.slug} />
+
+      {(() => {
+        const entry = courseVideosMap[course.slug];
+        const videos = entry?.[language] || entry?.en || [];
+        if (!videos.length) return null;
+        return (
+          <Card style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
+              <Video size={20} color="var(--accent-danger)" />
+              <h2 style={{ fontSize: '1.25rem', margin: 0 }}>YouTube Videos ({videos.length})</h2>
+              <Badge variant="warning">{t('resourcesOnlineOnly')}</Badge>
+            </div>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: '0.75rem' }}>
+              {videos.map((vid) => (
+                <a
+                  key={vid.url}
+                  href={vid.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '0.6rem',
+                    padding: '0.75rem',
+                    borderRadius: '10px',
+                    background: 'rgba(255,255,255,0.03)',
+                    border: '1px solid var(--glass-border)',
+                    textDecoration: 'none',
+                    color: 'inherit',
+                  }}
+                >
+                  <Video size={18} color="var(--accent-danger)" />
+                  <div style={{ flex: 1, minWidth: 0 }}>
+                    <div style={{ fontWeight: 600, fontSize: '0.9rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{vid.title}</div>
+                    <div style={{ color: 'var(--text-muted)', fontSize: '0.75rem' }}>{vid.channel}</div>
+                  </div>
+                  <ExternalLink size={14} color="var(--text-muted)" />
+                </a>
+              ))}
+            </div>
+          </Card>
+        );
+      })()}
 
       <CourseUpdatesBanner />
       <AuthorBanner />
