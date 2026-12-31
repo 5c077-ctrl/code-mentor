@@ -58,34 +58,18 @@ export async function POST(request: Request) {
         }
       }
     } catch (dbError) {
-      console.warn('Database query failed in login, using static demo mode fallback:', dbError);
+      console.error('Database query failed in login:', dbError);
+      return NextResponse.json(
+        { error: 'Authentication service is temporarily unavailable. Please try again later.' },
+        { status: 503 }
+      );
     }
 
-    // Fallback demo authentication for static/serverless Vercel environment
-    const mockUsername = cleanInput.includes('@') ? cleanInput.split('@')[0] : cleanInput;
-    const mockUserId = `user-${mockUsername}`;
-    const sessionToken = await encrypt({ userId: mockUserId, username: mockUsername });
-
-    const response = NextResponse.json({
-      user: {
-        id: mockUserId,
-        username: mockUsername,
-        email: cleanInput.includes('@') ? cleanInput : `${cleanInput}@codementor.pro`,
-        totalXp: 1250,
-        level: 5,
-        currentStreak: 3,
-      },
-    });
-
-    response.cookies.set('session', sessionToken, {
-      httpOnly: true,
-      secure: process.env.NODE_ENV === 'production',
-      sameSite: 'lax',
-      maxAge: 7 * 24 * 60 * 60,
-      path: '/',
-    });
-
-    return response;
+    // If DB was accessible but no match found, return invalid credentials
+    return NextResponse.json(
+      { error: 'Invalid email/username or password' },
+      { status: 401 }
+    );
   } catch (error: any) {
     console.error('Login error:', error);
     return NextResponse.json(
