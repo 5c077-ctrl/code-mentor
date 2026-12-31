@@ -95,11 +95,33 @@ ${notesBlock}
 ${codeContext ? `\nUser code snippet:\n\`\`\`\n${codeContext.slice(0, 600)}\n\`\`\`` : ''}`;
 }
 
+const LANG_NAMES2: Record<string, string> = {
+  en: 'English',
+  fr: 'French',
+  es: 'Spanish',
+  de: 'German',
+  pt: 'Portuguese',
+};
+
+const LOCALIZED_INTRO: Record<string, (q: string, ctx: string) => string> = {
+  fr: (q, ctx) => `### 🎓 Mentor IA (Mode hors ligne)\n\nVoici une analyse structurée pour **« ${q} »** dans la leçon **« ${ctx} »** :\n\n`,
+  es: (q, ctx) => `### 🎓 Mentor IA (Modo sin conexión)\n\nAquí tienes un análisis estructurado para **«${q}»** en la lección **«${ctx}»**:\n\n`,
+  de: (q, ctx) => `### 🎓 KI-Mentor (Offline-Modus)\n\nHier ist eine strukturierte Übersicht für **„${q}“** in der Lektion **„${ctx}“**:\n\n`,
+  pt: (q, ctx) => `### 🎓 Mentor IA (Modo offline)\n\nAqui está uma análise estruturada para **«${q}»** na lição **«${ctx}»**:\n\n`,
+};
+
+const LOCALIZED_OUTRO: Record<string, string> = {
+  fr: `\n\n*Réponse générée hors ligne en français. Connectez une clé API pour des réponses dynamiques complètes.*`,
+  es: `\n\n*Respuesta generada sin conexión en español. Configura una clave API para respuestas dinámicas completas.*`,
+  de: `\n\n*Offline-Antwort auf Deutsch. Verbinde einen API-Schlüssel für vollständige dynamische Antworten.*`,
+  pt: `\n\n*Resposta gerada offline em português. Configure uma chave API para respostas dinâmicas completas.*`,
+};
+
 export async function POST(req: Request) {
   try {
     const { messages, codeContext, lessonContext, courseSlug, language } = await req.json();
-    const lang = typeof language === 'string' && LANG_NAMES[language] ? language : 'en';
-    const langName = LANG_NAMES[lang];
+    const lang = typeof language === 'string' && LANG_NAMES2[language] ? language : 'en';
+    const langName = LANG_NAMES2[lang];
     const lastUserMessage =
       Array.isArray(messages) && messages.length > 0 ? String(messages[messages.length - 1].content || '') : '';
 
