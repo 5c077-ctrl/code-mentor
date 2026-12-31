@@ -5,13 +5,6 @@ import Card from '@/components/ui/Card';
 import Button from '@/components/ui/Button';
 import Badge from '@/components/ui/Badge';
 
-interface Question {
-  id: string;
-  text: string;
-  options: { id: string; text: string }[];
-  correctId: string;
-}
-
 import { useLanguageStore } from '@/store/useLanguageStore';
 import { useTranslation } from '@/lib/translations';
 
