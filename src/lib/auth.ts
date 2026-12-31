@@ -3,6 +3,9 @@ import bcrypt from 'bcryptjs';
 import { cookies } from 'next/headers';
 
 const secretKey = process.env.JWT_SECRET || 'secret';
+if (!process.env.JWT_SECRET && process.env.NODE_ENV === 'production') {
+  throw new Error('FATAL: JWT_SECRET environment variable is required in production.');
+}
 const key = new TextEncoder().encode(secretKey);
 
 export async function hashPassword(password: string): Promise<string> {
@@ -39,18 +42,3 @@ export async function getSession() {
   return await decrypt(session);
 }
 
-export async function updateSession() {
-  const session = (await cookies()).get('session')?.value;
-  if (!session) return;
-
-  const parsed = await decrypt(session);
-  if (!parsed) return;
-
-  parsed.expires = new Date(Date.now() + 7 * 24 * 60 * 60 * 1000);
-  const res = new Response();
-  res.headers.append(
-    'Set-Cookie',
-    `session=${await encrypt(parsed)}; Path=/; HttpOnly; SameSite=Lax; Max-Age=${7 * 24 * 60 * 60}`
-  );
-  return res;
-}
