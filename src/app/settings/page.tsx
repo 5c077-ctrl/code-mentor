@@ -5,9 +5,13 @@ import { Settings as SettingsIcon, User, Bell, Shield, Palette, Save, CheckCircl
 import Navbar from '@/components/layout/Navbar';
 import Sidebar from '@/components/layout/Sidebar';
 import Footer from '@/components/layout/Footer';
+import { useLanguageStore } from '@/store/useLanguageStore';
+import { useTranslation } from '@/lib/translations';
 import styles from './Settings.module.css';
 
 export default function SettingsPage() {
+  const language = useLanguageStore((state) => state.language);
+  const t = useTranslation(language);
   const [profile, setProfile] = useState({
     username: 'alex_developer',
     email: 'alex@example.com',
