@@ -13,10 +13,10 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className={styles.content}>
         <p>
-          &copy; {new Date().getFullYear()} <strong>Code-Mentor</strong>. Created by{' '}
+          &copy; {new Date().getFullYear()} <strong>Code-Mentor</strong>. {t('createdBy')}{' '}
           <Link href="/about" style={{ color: 'var(--accent-primary)', textDecoration: 'underline' }}>
             Scott Yann
-          </Link>. All rights reserved.
+          </Link>. {t('allRightsReserved')}
         </p>
         <div className={styles.links}>
           <Link href="/about">{t('aboutAuthor')}</Link>

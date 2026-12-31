@@ -17,7 +17,7 @@ export default function Navbar() {
     { label: t('home'), href: '/', icon: Home },
     { label: t('compilers'), href: '/compilers', icon: Code2 },
     { label: t('courses'), href: '/courses', icon: BookOpen },
-    { label: t('quizzes'), href: '/faq', icon: HelpCircle },
+    { label: t('faq'), href: '/faq', icon: HelpCircle },
     { label: t('leaderboard'), href: '/leaderboard', icon: Trophy },
   ];
 
@@ -57,12 +57,12 @@ export default function Navbar() {
           <Search size={16} className={styles.searchIcon} />
           <input type="text" placeholder={t('searchPlaceholder')} />
         </div>
-        <button className={styles.iconBtn} title="Notifications">
+        <button className={styles.iconBtn} title={t('notificationsTitle')}>
           <Bell size={18} />
         </button>
-        <button className={styles.profileBtn} title="User Profile">
+        <Link href="/profile" className={styles.profileBtn} title={t('userProfileTitle')}>
           <User size={18} />
-        </button>
+        </Link>
       </div>
     </header>
   );
