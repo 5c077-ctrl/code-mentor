@@ -79,10 +79,10 @@ export default function AiChatPanel({ currentCode, lessonContext, courseSlug }: 
       while (true) {
         const { value, done } = await reader.read();
         if (done) break;
-        
+
         const text = decoder.decode(value);
         assistantMsg += text;
-        
+
         setMessages(prev => {
           const updated = [...prev];
           updated[updated.length - 1] = { ...updated[updated.length - 1], content: assistantMsg };
@@ -148,8 +148,8 @@ export default function AiChatPanel({ currentCode, lessonContext, courseSlug }: 
       </div>
 
       <div style={{ display: 'flex', gap: '0.5rem', marginTop: 'auto' }}>
-        <input 
-          type="text" 
+        <input
+          type="text"
           value={input}
           onChange={(e) => setInput(e.target.value)}
           onKeyDown={(e) => e.key === 'Enter' && handleSend()}
