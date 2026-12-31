@@ -21,6 +21,8 @@ import {
   ChevronRight
 } from 'lucide-react';
 import styles from './Career.module.css';
+import { useLanguageStore } from '@/store/useLanguageStore';
+import { useTranslation } from '@/lib/translations';
 
 interface DSAProblem {
   id: string;
@@ -46,6 +48,8 @@ interface SystemDesignPattern {
 export default function CareerHubPage() {
   const [activeTab, setActiveTab] = useState<'dsa' | 'system-design' | 'mock-interview' | 'checklist'>('dsa');
   const [selectedProblem, setSelectedProblem] = useState<DSAProblem | null>(null);
+  const language = useLanguageStore((state) => state.language);
+  const t = useTranslation(language);
 
   const dsaProblems: DSAProblem[] = [
     {
@@ -143,7 +147,7 @@ export default function CareerHubPage() {
         <Badge variant="primary" style={{ marginBottom: '1rem', display: 'inline-block' }}>
           🚀 Big-Tech Career Acceleration Track
         </Badge>
-        <h1 className={styles.title}>Land Your Dream Role at FAANG & Top Tech</h1>
+        <h1 className={styles.title}>{t('careerHub')}</h1>
         <p className={styles.subtitle}>
           Master Data Structures & Algorithms, System Design, and Real-World Technical Interviewing. Designed by <strong>Scott Yann</strong> and powered by <strong>Gemini AI</strong> to make you career-ready for top engineering companies.
         </p>
@@ -154,25 +158,25 @@ export default function CareerHubPage() {
             className={`${styles.tabBtn} ${activeTab === 'dsa' ? styles.active : ''}`}
             onClick={() => setActiveTab('dsa')}
           >
-            <Code2 size={18} /> FAANG DS&A Coding Arena
+            <Code2 size={18} /> {t('careerTabDsa')}
           </button>
           <button
             className={`${styles.tabBtn} ${activeTab === 'system-design' ? styles.active : ''}`}
             onClick={() => setActiveTab('system-design')}
           >
-            <Layers size={18} /> System Design Masterclass
+            <Layers size={18} /> {t('careerTabSystem')}
           </button>
           <button
             className={`${styles.tabBtn} ${activeTab === 'mock-interview' ? styles.active : ''}`}
             onClick={() => setActiveTab('mock-interview')}
           >
-            <MessageSquare size={18} /> AI Mock Interviewer
+            <MessageSquare size={18} /> {t('careerTabMock')}
           </button>
           <button
             className={`${styles.tabBtn} ${activeTab === 'checklist' ? styles.active : ''}`}
             onClick={() => setActiveTab('checklist')}
           >
-            <Award size={18} /> Career Readiness Checklist
+            <Award size={18} /> {t('careerTabChecklist')}
           </button>
         </div>
       </section>
