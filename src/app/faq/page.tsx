@@ -1,10 +1,12 @@
 'use client';
 
 import { useState } from 'react';
-import { HelpCircle, Search, ChevronDown, ChevronUp, Mail, MessageSquare } from 'lucide-react';
+import { HelpCircle, Search, ChevronDown, ChevronUp, Mail } from 'lucide-react';
 import Navbar from '@/components/layout/Navbar';
 import Sidebar from '@/components/layout/Sidebar';
 import Footer from '@/components/layout/Footer';
+import { useLanguageStore } from '@/store/useLanguageStore';
+import { useTranslation } from '@/lib/translations';
 import styles from './Faq.module.css';
 
 interface FaqItem {
@@ -15,6 +17,9 @@ interface FaqItem {
 }
 
 export default function FaqPage() {
+  const language = useLanguageStore((state) => state.language);
+  const t = useTranslation(language);
+
   const [search, setSearch] = useState('');
   const [activeCategory, setActiveCategory] = useState<string>('all');
   const [openId, setOpenId] = useState<string | null>('1');
