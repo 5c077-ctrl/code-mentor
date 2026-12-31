@@ -268,12 +268,12 @@ export async function getCourseProgress(userId: string, courseId: string) {
     console.error('Database query error in getCourseProgress:', err);
   }
 
-  // Safe non-null fallback for static/offline execution
+  // Safe non-null fallback — must NOT claim completion when DB is unavailable
   return {
-    totalLessons: 10,
-    completedLessons: 10,
-    isComplete: true,
-    percentage: 100,
+    totalLessons: 0,
+    completedLessons: 0,
+    isComplete: false,
+    percentage: 0,
   };
 }
 
@@ -301,12 +301,12 @@ export async function getUserStats(userId: string) {
   }
 
   return {
-    totalXp: 1250,
-    level: 5,
-    currentStreak: 3,
+    totalXp: 0,
+    level: 1,
+    currentStreak: 0,
     _count: {
-      certificates: 1,
-      progress: 12,
+      certificates: 0,
+      progress: 0,
     },
   };
 }
@@ -352,16 +352,7 @@ export async function createCertificate(
     });
   } catch (err) {
     console.error('Database error in createCertificate:', err);
-    return {
-      id: `cert-${Date.now()}`,
-      userId,
-      courseId,
-      certificateNumber: `CM-${Date.now()}-STATIC`,
-      finalScore: finalScore || 100,
-      issuedAt: new Date(),
-      user: { username: 'Student' },
-      course: { title: 'Code Mentor Certified Course', slug: 'certified-course' },
-    };
+    return null;
   }
 }
 
