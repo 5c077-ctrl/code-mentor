@@ -66,29 +66,12 @@ export async function POST(request: Request) {
 
       return response;
     } catch (dbError) {
-      console.warn('Database query failed in registration, using static fallback:', dbError);
+      console.error('Database query failed in registration:', dbError);
+      return NextResponse.json(
+        { error: 'Registration service is temporarily unavailable. Please try again later.' },
+        { status: 503 }
+      );
     }
-
-    // Static registration fallback for production serverless
-    const mockUserId = `user-${Date.now()}`;
-    const sessionToken = await encrypt({ userId: mockUserId, username: cleanUsername });
-
-    const response = NextResponse.json(
-      {
-        user: { id: mockUserId, username: cleanUsername, email: cleanEmail },
-      },
-      { status: 201 }
-    );
-
-    response.cookies.set('session', sessionToken, {
-      httpOnly: true,
-      secure: process.env.NODE_ENV === 'production',
-      sameSite: 'lax',
-      maxAge: 7 * 24 * 60 * 60,
-      path: '/',
-    });
-
-    return response;
   } catch (error: any) {
     console.error('Registration error:', error);
     return NextResponse.json(
