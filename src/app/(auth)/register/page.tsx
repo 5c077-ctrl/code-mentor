@@ -6,6 +6,8 @@ import { useAuthStore } from '@/store/useAuthStore';
 import Card from '@/components/ui/Card';
 import Button from '@/components/ui/Button';
 import { UserPlus, User, Lock, Mail } from 'lucide-react';
+import { useLanguageStore } from '@/store/useLanguageStore';
+import { useTranslation } from '@/lib/translations';
 
 export default function RegisterPage() {
   const [email, setEmail] = useState('');
@@ -14,6 +16,8 @@ export default function RegisterPage() {
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
   const checkAuth = useAuthStore(state => state.checkAuth);
+  const language = useLanguageStore((state) => state.language);
+  const t = useTranslation(language);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -39,11 +43,11 @@ export default function RegisterPage() {
         // Redirect directly to courses page smoothly across Mobile & PC
         window.location.href = '/courses';
       } else {
-        setError(data.error || 'Registration failed');
+        setError(data.error || t('registrationFailed'));
         setLoading(false);
       }
     } catch (err: any) {
-      setError(err?.message || 'An unexpected connection error occurred');
+      setError(err?.message || t('unexpectedError'));
       setLoading(false);
     }
   };
@@ -74,9 +78,9 @@ export default function RegisterPage() {
           }}>
             <UserPlus size={28} />
           </div>
-          <h1 style={{ fontSize: '1.75rem', fontWeight: 800, margin: '0 0 0.35rem 0' }}>Create Account</h1>
+          <h1 style={{ fontSize: '1.75rem', fontWeight: 800, margin: '0 0 0.35rem 0' }}>{t('createAccount')}</h1>
           <p style={{ color: 'var(--text-secondary)', fontSize: '0.875rem', margin: 0 }}>
-            Join Code-Mentor to access interactive tracks & certifications
+            {t('registerSubtitle')}
           </p>
         </div>
 
@@ -98,7 +102,7 @@ export default function RegisterPage() {
         
         <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '1.1rem' }}>
           <div>
-            <label style={{ display: 'block', marginBottom: '0.4rem', fontSize: '0.85rem', fontWeight: 600 }}>Username</label>
+            <label style={{ display: 'block', marginBottom: '0.4rem', fontSize: '0.85rem', fontWeight: 600 }}>{t('usernameLabel')}</label>
             <div style={{ position: 'relative', display: 'flex', alignItems: 'center' }}>
               <User size={18} style={{ position: 'absolute', left: '0.85rem', color: 'var(--text-muted)' }} />
               <input 
@@ -122,7 +126,7 @@ export default function RegisterPage() {
           </div>
 
           <div>
-            <label style={{ display: 'block', marginBottom: '0.4rem', fontSize: '0.85rem', fontWeight: 600 }}>Email</label>
+            <label style={{ display: 'block', marginBottom: '0.4rem', fontSize: '0.85rem', fontWeight: 600 }}>{t('emailLabel')}</label>
             <div style={{ position: 'relative', display: 'flex', alignItems: 'center' }}>
               <Mail size={18} style={{ position: 'absolute', left: '0.85rem', color: 'var(--text-muted)' }} />
               <input 
@@ -146,7 +150,7 @@ export default function RegisterPage() {
           </div>
 
           <div>
-            <label style={{ display: 'block', marginBottom: '0.4rem', fontSize: '0.85rem', fontWeight: 600 }}>Password</label>
+            <label style={{ display: 'block', marginBottom: '0.4rem', fontSize: '0.85rem', fontWeight: 600 }}>{t('passwordLabel')}</label>
             <div style={{ position: 'relative', display: 'flex', alignItems: 'center' }}>
               <Lock size={18} style={{ position: 'absolute', left: '0.85rem', color: 'var(--text-muted)' }} />
               <input 
@@ -170,12 +174,12 @@ export default function RegisterPage() {
           </div>
 
           <Button type="submit" fullWidth disabled={loading} style={{ marginTop: '0.5rem', padding: '0.85rem', fontSize: '1rem', fontWeight: 700 }}>
-            {loading ? 'Creating Account & Redirecting...' : 'Register'}
+            {loading ? t('creatingAccount') : t('register')}
           </Button>
         </form>
 
         <p style={{ textAlign: 'center', marginTop: '1.75rem', fontSize: '0.875rem', color: 'var(--text-secondary)', margin: '1.75rem 0 0 0' }}>
-          Already have an account? <Link href="/login" style={{ color: 'var(--accent-primary)', fontWeight: 600 }}>Login</Link>
+          {t('alreadyHaveAccount')} <Link href="/login" style={{ color: 'var(--accent-primary)', fontWeight: 600 }}>{t('login')}</Link>
         </p>
       </Card>
     </div>

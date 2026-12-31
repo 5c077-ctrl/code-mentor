@@ -5,7 +5,9 @@ import Link from 'next/link';
 import { useAuthStore } from '@/store/useAuthStore';
 import Card from '@/components/ui/Card';
 import Button from '@/components/ui/Button';
-import { LogIn, Lock, Mail, Sparkles, CheckCircle2 } from 'lucide-react';
+import { LogIn, Lock, Mail, Sparkles } from 'lucide-react';
+import { useLanguageStore } from '@/store/useLanguageStore';
+import { useTranslation } from '@/lib/translations';
 
 export default function LoginPage() {
   const [email, setEmail] = useState('');
@@ -13,6 +15,8 @@ export default function LoginPage() {
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
   const checkAuth = useAuthStore(state => state.checkAuth);
+  const language = useLanguageStore((state) => state.language);
+  const t = useTranslation(language);
 
   const performLogin = async (loginEmail: string, loginPass: string) => {
     setError('');
@@ -37,11 +41,11 @@ export default function LoginPage() {
         // Redirect directly to courses page smoothly across Mobile & PC
         window.location.href = '/courses';
       } else {
-        setError(data.error || 'Invalid email or password');
+        setError(data.error || t('invalidCredentials'));
         setLoading(false);
       }
     } catch (err: any) {
-      setError(err?.message || 'An unexpected connection error occurred');
+      setError(err?.message || t('unexpectedError'));
       setLoading(false);
     }
   };
@@ -83,9 +87,9 @@ export default function LoginPage() {
           }}>
             <LogIn size={28} />
           </div>
-          <h1 style={{ fontSize: '1.75rem', fontWeight: 800, margin: '0 0 0.35rem 0' }}>Welcome Back</h1>
+          <h1 style={{ fontSize: '1.75rem', fontWeight: 800, margin: '0 0 0.35rem 0' }}>{t('welcomeBack')}</h1>
           <p style={{ color: 'var(--text-secondary)', fontSize: '0.875rem', margin: 0 }}>
-            Sign in to access all interactive courses & live compilers
+            {t('signInSubtitle')}
           </p>
         </div>
 
@@ -108,7 +112,7 @@ export default function LoginPage() {
         <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '1.1rem' }}>
           <div>
             <label style={{ display: 'block', marginBottom: '0.4rem', fontSize: '0.85rem', fontWeight: 600 }}>
-              Email or Username
+              {t('emailOrUsername')}
             </label>
             <div style={{ position: 'relative', display: 'flex', alignItems: 'center' }}>
               <Mail size={18} style={{ position: 'absolute', left: '0.85rem', color: 'var(--text-muted)' }} />
@@ -134,7 +138,7 @@ export default function LoginPage() {
 
           <div>
             <label style={{ display: 'block', marginBottom: '0.4rem', fontSize: '0.85rem', fontWeight: 600 }}>
-              Password
+              {t('passwordLabel')}
             </label>
             <div style={{ position: 'relative', display: 'flex', alignItems: 'center' }}>
               <Lock size={18} style={{ position: 'absolute', left: '0.85rem', color: 'var(--text-muted)' }} />
@@ -159,7 +163,7 @@ export default function LoginPage() {
           </div>
 
           <Button type="submit" fullWidth disabled={loading} style={{ marginTop: '0.5rem', padding: '0.85rem', fontSize: '1rem', fontWeight: 700 }}>
-            {loading ? 'Logging in & Redirecting...' : 'Sign In'}
+            {loading ? t('loggingIn') : t('signIn')}
           </Button>
 
           {/* Quick Demo Access for Mobile & PC Users */}
@@ -183,12 +187,12 @@ export default function LoginPage() {
               transition: 'all 0.2s ease',
             }}
           >
-            <Sparkles size={16} /> Quick 1-Tap Demo Login
+            <Sparkles size={16} /> {t('quickDemoLogin')}
           </button>
         </form>
 
         <p style={{ textAlign: 'center', marginTop: '1.75rem', fontSize: '0.875rem', color: 'var(--text-secondary)', margin: '1.75rem 0 0 0' }}>
-          Don't have an account? <Link href="/register" style={{ color: 'var(--accent-primary)', fontWeight: 600 }}>Create Account</Link>
+          {t('noAccount')} <Link href="/register" style={{ color: 'var(--accent-primary)', fontWeight: 600 }}>{t('createAccount')}</Link>
         </p>
       </Card>
     </div>
