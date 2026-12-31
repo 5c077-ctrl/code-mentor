@@ -5,9 +5,9 @@ import LessonClientView from './LessonClientView';
 export default async function LessonPage({
   params,
 }: {
-  params: { slug: string; lessonId: string } | Promise<{ slug: string; lessonId: string }>;
+  params: Promise<{ slug: string; lessonId: string }>;
 }) {
-  const resolvedParams = await Promise.resolve(params);
+  const resolvedParams = await params;
   const { slug, lessonId } = resolvedParams;
   const data = await getLessonBySlug(slug, lessonId);
 
