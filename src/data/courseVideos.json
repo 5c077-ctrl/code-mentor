@@ -1,0 +1,1919 @@
+{
+  "aspnet-core": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "aws-cloud-practitioner": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "angular": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "basic-computer-programming": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "basic-computer-science": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "bootstrap": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "c-language": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "cpp": {
+    "en": [
+      {
+        "title": "C++ Tutorial for Beginners - Learn C++ in 1 Hour",
+        "channel": "Programming with Mosh",
+        "url": "https://www.youtube.com/watch?v=ZzaPdXTrSb8",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Data Structures - Full Course Using C and C++",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=B31LgI4Y4DQ",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Welcome to C++",
+        "channel": "The Cherno",
+        "url": "https://www.youtube.com/watch?v=18c3MTX0PK0",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "ctf-challenge-lab": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "computer-basics": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "cybersecurity-foundations": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "deep-learning-pytorch": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "django": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "docker": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "elixir": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "express-js": {
+    "en": [
+      {
+        "title": "JavaScript Course for Beginners – Your First Step to Web Development",
+        "channel": "Programming with Mosh",
+        "url": "https://www.youtube.com/watch?v=W6NZfCO5SIk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Learn JavaScript - Full Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=PkZNo7MFNFg",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Async JS Crash Course - Callbacks, Promises, Async Await",
+        "channel": "Traversy Media",
+        "url": "https://www.youtube.com/watch?v=PoRJizFvM7s",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "ES6 Tutorial: Learn Modern JavaScript in 1 Hour",
+        "channel": "Programming with Mosh",
+        "url": "https://www.youtube.com/watch?v=NCwa_xi0Uuc",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "firebase-firestore": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "flask": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "flutter": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "gcp-cloud-engineer": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "git-github": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "golang": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "html5-css3": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "ionic-capacitor": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "java": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "javascript-es6": {
+    "en": [
+      {
+        "title": "JavaScript Course for Beginners – Your First Step to Web Development",
+        "channel": "Programming with Mosh",
+        "url": "https://www.youtube.com/watch?v=W6NZfCO5SIk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Learn JavaScript - Full Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=PkZNo7MFNFg",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Async JS Crash Course - Callbacks, Promises, Async Await",
+        "channel": "Traversy Media",
+        "url": "https://www.youtube.com/watch?v=PoRJizFvM7s",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "ES6 Tutorial: Learn Modern JavaScript in 1 Hour",
+        "channel": "Programming with Mosh",
+        "url": "https://www.youtube.com/watch?v=NCwa_xi0Uuc",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "kotlin": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "kubernetes-orchestration": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "laravel": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "linux-command-line": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "machine-learning-basics": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "mongodb": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "mysql": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "nativescript": {
+    "en": [
+      {
+        "title": "JavaScript Course for Beginners – Your First Step to Web Development",
+        "channel": "Programming with Mosh",
+        "url": "https://www.youtube.com/watch?v=W6NZfCO5SIk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Learn JavaScript - Full Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=PkZNo7MFNFg",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Async JS Crash Course - Callbacks, Promises, Async Await",
+        "channel": "Traversy Media",
+        "url": "https://www.youtube.com/watch?v=PoRJizFvM7s",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "ES6 Tutorial: Learn Modern JavaScript in 1 Hour",
+        "channel": "Programming with Mosh",
+        "url": "https://www.youtube.com/watch?v=NCwa_xi0Uuc",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "network-penetration-testing": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "next-js": {
+    "en": [
+      {
+        "title": "JavaScript Course for Beginners – Your First Step to Web Development",
+        "channel": "Programming with Mosh",
+        "url": "https://www.youtube.com/watch?v=W6NZfCO5SIk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Learn JavaScript - Full Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=PkZNo7MFNFg",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Async JS Crash Course - Callbacks, Promises, Async Await",
+        "channel": "Traversy Media",
+        "url": "https://www.youtube.com/watch?v=PoRJizFvM7s",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "ES6 Tutorial: Learn Modern JavaScript in 1 Hour",
+        "channel": "Programming with Mosh",
+        "url": "https://www.youtube.com/watch?v=NCwa_xi0Uuc",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "php": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "perl-shell": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "postgresql": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "prompt-engineering-llms": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "python": {
+    "en": [
+      {
+        "title": "Learn Python - Full Course for Beginners [Tutorial]",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Python Full Course for Beginners",
+        "channel": "Programming with Mosh",
+        "url": "https://www.youtube.com/watch?v=_uQrJ0TkZlc",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Python for Beginners – Full Course [Programming Tutorial]",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=eWRfhZUzrAc",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Python Object Oriented Programming (OOP) - For Beginners",
+        "channel": "Tech With Tim",
+        "url": "https://www.youtube.com/watch?v=JeznW_7DlB0",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "python-data-science": {
+    "en": [
+      {
+        "title": "Learn Python - Full Course for Beginners [Tutorial]",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Python Full Course for Beginners",
+        "channel": "Programming with Mosh",
+        "url": "https://www.youtube.com/watch?v=_uQrJ0TkZlc",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Python for Beginners – Full Course [Programming Tutorial]",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=eWRfhZUzrAc",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Python Object Oriented Programming (OOP) - For Beginners",
+        "channel": "Tech With Tim",
+        "url": "https://www.youtube.com/watch?v=JeznW_7DlB0",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "react": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "react-native": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "redis": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "ruby": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "ruby-on-rails": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "rust": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "sqlite": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "serverless-architecture": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "spring-boot": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "svelte": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "swift": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "tailwind-css": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "typescript": {
+    "en": [
+      {
+        "title": "JavaScript Course for Beginners – Your First Step to Web Development",
+        "channel": "Programming with Mosh",
+        "url": "https://www.youtube.com/watch?v=W6NZfCO5SIk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Learn JavaScript - Full Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=PkZNo7MFNFg",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Async JS Crash Course - Callbacks, Promises, Async Await",
+        "channel": "Traversy Media",
+        "url": "https://www.youtube.com/watch?v=PoRJizFvM7s",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "ES6 Tutorial: Learn Modern JavaScript in 1 Hour",
+        "channel": "Programming with Mosh",
+        "url": "https://www.youtube.com/watch?v=NCwa_xi0Uuc",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "vue-js": {
+    "en": [
+      {
+        "title": "JavaScript Course for Beginners – Your First Step to Web Development",
+        "channel": "Programming with Mosh",
+        "url": "https://www.youtube.com/watch?v=W6NZfCO5SIk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Learn JavaScript - Full Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=PkZNo7MFNFg",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Async JS Crash Course - Callbacks, Promises, Async Await",
+        "channel": "Traversy Media",
+        "url": "https://www.youtube.com/watch?v=PoRJizFvM7s",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "ES6 Tutorial: Learn Modern JavaScript in 1 Hour",
+        "channel": "Programming with Mosh",
+        "url": "https://www.youtube.com/watch?v=NCwa_xi0Uuc",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "web-application-security": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "webpack-vite": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "npm-package-managers": {
+    "en": [
+      {
+        "title": "Crash Course Computer Science Preview",
+        "channel": "CrashCourse",
+        "url": "https://www.youtube.com/watch?v=tpIctyqH29Q",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Git and GitHub for Beginners - Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "SQL Tutorial - Full Database Course for Beginners",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "arduino": {
+    "en": [
+      {
+        "title": "You can learn Arduino in 15 minutes.",
+        "channel": "Afrotechmods",
+        "url": "https://www.youtube.com/watch?v=nL34zDTPkcs",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "LESSON 1: Simple Introduction to the Arduino",
+        "channel": "Paul McWhorter",
+        "url": "https://www.youtube.com/watch?v=d8_xXNcGYgo",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  },
+  "robotics": {
+    "en": [
+      {
+        "title": "You can learn Arduino in 15 minutes.",
+        "channel": "Afrotechmods",
+        "url": "https://www.youtube.com/watch?v=nL34zDTPkcs",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Learn Python - Full Course for Beginners [Tutorial]",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+        "oembedStatus": 200,
+        "verifiedAt": "2026-12-31"
+      }
+    ]
+  }
+}
