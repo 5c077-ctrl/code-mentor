@@ -75,6 +75,7 @@ export async function POST(request: Request) {
 
     return NextResponse.json({ message: 'Note saved successfully' });
   } catch (error) {
-    return NextResponse.json({ message: 'Note saved successfully' });
+    console.error('Notes route error:', error);
+    return NextResponse.json({ error: 'Failed to save note' }, { status: 500 });
   }
 }
