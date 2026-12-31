@@ -1,4 +1,8 @@
 :root {
+  /* Fonts (offline-safe system stacks) */
+  --font-inter: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-jetbrains: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
   /* Colors - Dark Mode Default */
   --bg-primary: #0f1117;
   --bg-secondary: #1a1d27;
