@@ -32,15 +32,19 @@ export default function Sidebar() {
     { href: '/dashboard', label: t('dashboard'), icon: <LayoutDashboard size={18} /> },
     { href: '/courses', label: t('allCourses'), icon: <BookOpen size={18} /> },
     { href: '/career', label: t('careerHub'), icon: <Briefcase size={18} color="#10b981" /> },
+    { href: '/resources', label: t('resourcesTitle'), icon: <BookOpen size={18} /> },
     { href: '/leaderboard', label: t('leaderboard'), icon: <Trophy size={18} /> },
     { href: '/faq', label: t('faq'), icon: <HelpCircle size={18} /> },
     { href: '/settings', label: t('settings'), icon: <Settings size={18} /> },
   ];
 
   const categoryLinks = [
+    { href: '/courses?category=basics', label: t('cat_basics'), icon: <BookOpen size={16} /> },
     { href: '/courses?category=programming', label: t('programming'), icon: <Code2 size={16} /> },
     { href: '/courses?category=web-development', label: t('webDev'), icon: <Globe size={16} /> },
-    { href: '/courses?category=devops', label: t('devops'), icon: <GitBranch size={16} /> },
+    { href: '/courses?category=frontend-frameworks', label: t('cat_frontend'), icon: <Globe size={16} /> },
+    { href: '/courses?category=backend-frameworks', label: t('cat_backend'), icon: <Code2 size={16} /> },
+    { href: '/courses?category=good-to-know', label: t('devops'), icon: <GitBranch size={16} /> },
     { href: '/courses?category=databases', label: t('databases'), icon: <Database size={16} /> },
     { href: '/courses?category=ethical-hacking', label: t('ethicalHacking'), icon: <Shield size={16} /> },
     { href: '/courses?category=ai-ml', label: t('aiMl'), icon: <Brain size={16} /> },
