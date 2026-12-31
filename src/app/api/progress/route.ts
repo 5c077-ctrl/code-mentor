@@ -40,6 +40,7 @@ export async function POST(req: Request) {
 
     return NextResponse.json({ success: true });
   } catch (error) {
-    return NextResponse.json({ success: true });
+    console.error('Progress route error:', error);
+    return NextResponse.json({ error: 'Failed to save progress' }, { status: 500 });
   }
 }
