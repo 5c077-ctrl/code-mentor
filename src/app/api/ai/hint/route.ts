@@ -22,7 +22,7 @@ export async function POST(req: Request) {
     ${error || 'None'}`;
 
     const message = await anthropic.messages.create({
-      model: 'claude-3-haiku-20240307',
+      model: 'claude-haiku-4-20250414',
       max_tokens: 250,
       messages: [{ role: 'user', content: prompt }]
     });
