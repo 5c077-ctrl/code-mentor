@@ -15,6 +15,7 @@ import CertificateModal from '@/components/learn/CertificateModal';
 import styles from './LessonView.module.css';
 
 import { useLanguageStore } from '@/store/useLanguageStore';
+import { useLearnStore } from '@/store/useLearnStore';
 import { useTranslation } from '@/lib/translations';
 import { translateContent } from '@/lib/contentTranslator';
 
@@ -35,7 +36,10 @@ export default function LessonClientView({
 }) {
   const [activeTool, setActiveTool] = useState<ActiveTool>(null);
   const [showCertificate, setShowCertificate] = useState(false);
-  const [isQuizPassed, setIsQuizPassed] = useState<boolean>(false);
+  const recordQuizPass = useLearnStore((state) => state.recordQuizPass);
+  const queueProgressSync = useLearnStore((state) => state.queueProgressSync);
+  const savedQuizPass = useLearnStore((state) => state.quizPassed[lesson.id]);
+  const [isQuizPassed, setIsQuizPassed] = useState<boolean>(Boolean(savedQuizPass));
 
   const language = useLanguageStore((state) => state.language);
   const t = useTranslation(language);
@@ -184,14 +188,35 @@ export default function LessonClientView({
   const handleQuizComplete = async (score: number, passed: boolean) => {
     if (passed) {
       setIsQuizPassed(true);
+      recordQuizPass(lesson.id, score);
       try {
-        await fetch('/api/progress', {
+        if (typeof navigator !== 'undefined' && !navigator.onLine) {
+          queueProgressSync({
+            lessonId: lesson.id,
+            xpEarned: lesson.xpReward,
+            completedAt: new Date().toISOString(),
+          });
+          return;
+        }
+        const res = await fetch('/api/progress', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ lessonId: lesson.id, xpEarned: lesson.xpReward }),
         });
+        if (!res.ok) {
+          queueProgressSync({
+            lessonId: lesson.id,
+            xpEarned: lesson.xpReward,
+            completedAt: new Date().toISOString(),
+          });
+        }
       } catch (err) {
-        console.error('Failed to save progress', err);
+        queueProgressSync({
+          lessonId: lesson.id,
+          xpEarned: lesson.xpReward,
+          completedAt: new Date().toISOString(),
+        });
+        console.warn('Progress saved locally; will sync when online.', err);
       }
     }
   };
@@ -322,10 +347,10 @@ export default function LessonClientView({
           <div className={`glass-panel ${styles.panelCard}`}>
             <div className={styles.panelHeader}>
               <div className={styles.panelTitle}>
-                {activeTool === 'editor' && <><Code2 size={18} color="#8b5cf6" /> Code Editor</>}
-                {activeTool === 'notes' && <><FileText size={18} color="#10b981" /> My Notes</>}
-                {activeTool === 'quiz' && <><PlayCircle size={18} color="#f59e0b" /> Lesson Quiz</>}
-                {activeTool === 'ai' && <><HelpCircle size={18} color="#3b82f6" /> AI Tutor</>}
+                {activeTool === 'editor' && <><Code2 size={18} color="#8b5cf6" /> {t('codeEditor')}</>}
+                {activeTool === 'notes' && <><FileText size={18} color="#10b981" /> {t('myNotes')}</>}
+                {activeTool === 'quiz' && <><PlayCircle size={18} color="#f59e0b" /> {t('quizzesTab')}</>}
+                {activeTool === 'ai' && <><HelpCircle size={18} color="#3b82f6" /> {t('aiTutor')}</>}
               </div>
 
               <button className={styles.closeBtn} onClick={() => setActiveTool(null)} title="Close Panel">
@@ -341,7 +366,7 @@ export default function LessonClientView({
                 <NotesPanel lessonId={lesson.id} lessonTitle={lesson.title} />
               )}
               {activeTool === 'ai' && (
-                <AiChatPanel currentCode={lesson.starterCode || ''} lessonContext={`${courseTitle} - ${lesson.title}`} />
+                <AiChatPanel currentCode={lesson.starterCode || ''} lessonContext={`${courseTitle} - ${lesson.title}`} courseSlug={courseSlug} />
               )}
               {activeTool === 'quiz' && quizQuestions && (
                 <QuizEngine 
