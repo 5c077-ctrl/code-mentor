@@ -1,13 +1,20 @@
+'use client';
+
 import Card from '@/components/ui/Card';
 import AuthorBanner from '@/components/ui/AuthorBanner';
+import { useLanguageStore } from '@/store/useLanguageStore';
+import { useTranslation } from '@/lib/translations';
 
 export default function AboutPage() {
+  const language = useLanguageStore((state) => state.language);
+  const t = useTranslation(language);
+
   return (
     <div style={{ maxWidth: '950px', margin: '0 auto' }}>
       <header style={{ textAlign: 'center', marginBottom: '3rem', paddingTop: '2rem' }}>
-        <h1 style={{ fontSize: '3rem', marginBottom: '1rem', fontWeight: 800 }}>About Code Mentor</h1>
+        <h1 style={{ fontSize: '3rem', marginBottom: '1rem', fontWeight: 800 }}>{t('aboutTitle')}</h1>
         <p style={{ color: 'var(--text-secondary)', fontSize: '1.25rem' }}>
-          An enterprise-grade, AI-driven learning platform built for the modern developer.
+          {t('aboutSubtitle')}
         </p>
       </header>
 
@@ -15,20 +22,20 @@ export default function AboutPage() {
         <AuthorBanner />
 
         <Card>
-          <h2 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>Our Mission</h2>
+          <h2 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>{t('aboutMissionTitle')}</h2>
           <p style={{ color: 'var(--text-secondary)', lineHeight: 1.7, fontSize: '1.05rem' }}>
-            Code-Mentor is designed to bridge the gap between theory and practice. By combining interactive coding environments, mandatory lesson quizzes, and real-time AI assistance, we enable learners to overcome roadblocks faster, retain knowledge better, and master modern software engineering.
+            {t('aboutMissionBody')}
           </p>
         </Card>
 
         <Card>
-          <h2 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>Technology Stack</h2>
+          <h2 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>{t('aboutStackTitle')}</h2>
           <ul style={{ color: 'var(--text-secondary)', lineHeight: 1.7, paddingLeft: '1.5rem', fontSize: '1rem' }}>
-            <li><strong>Frontend:</strong> Next.js 16 App Router, React 19, Framer Motion</li>
-            <li><strong>Backend:</strong> Next.js Route Handlers, Prisma ORM, SQLite/PostgreSQL</li>
-            <li><strong>Styling:</strong> Pure CSS Modules with Custom Properties & Glassmorphism</li>
-            <li><strong>State Management:</strong> Zustand</li>
-            <li><strong>AI Tutor:</strong> Google Gemini & Claude SDK integration</li>
+            <li>{t('aboutStackFrontend')}</li>
+            <li>{t('aboutStackBackend')}</li>
+            <li>{t('aboutStackStyling')}</li>
+            <li>{t('aboutStackState')}</li>
+            <li>{t('aboutStackAi')}</li>
           </ul>
         </Card>
       </div>

@@ -6,6 +6,8 @@ import Badge from '@/components/ui/Badge';
 import Button from '@/components/ui/Button';
 import { User, Award, Shield, Download } from 'lucide-react';
 import { useState } from 'react';
+import { useLanguageStore } from '@/store/useLanguageStore';
+import { useTranslation } from '@/lib/translations';
 
 export default function ProfileClientView({
   stats,
@@ -20,6 +22,8 @@ export default function ProfileClientView({
 }) {
   const { logout } = useAuthStore();
   const [downloadingCertId, setDownloadingCertId] = useState<string | null>(null);
+  const language = useLanguageStore((state) => state.language);
+  const t = useTranslation(language);
 
   const handleDownload = async (courseId: string, courseTitle: string, certId: string) => {
     setDownloadingCertId(certId);
@@ -43,7 +47,7 @@ export default function ProfileClientView({
       window.URL.revokeObjectURL(url);
     } catch (error) {
       console.error(error);
-      alert('Failed to download certificate.');
+      alert(t('downloadCertFailed'));
     } finally {
       setDownloadingCertId(null);
     }
@@ -53,10 +57,10 @@ export default function ProfileClientView({
     <div>
       <header style={{ marginBottom: '2rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         <div>
-          <h1 style={{ fontSize: '2.5rem', marginBottom: '0.5rem' }}>Profile</h1>
-          <p style={{ color: 'var(--text-secondary)' }}>Manage your personal details and view achievements.</p>
+          <h1 style={{ fontSize: '2.5rem', marginBottom: '0.5rem' }}>{t('profileTitle')}</h1>
+          <p style={{ color: 'var(--text-secondary)' }}>{t('profileSubtitle')}</p>
         </div>
-        <Button variant="secondary" onClick={() => logout()}>Logout</Button>
+        <Button variant="secondary" onClick={() => logout()}>{t('logout')}</Button>
       </header>
 
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 2fr', gap: '2rem' }}>
@@ -66,16 +70,16 @@ export default function ProfileClientView({
           </div>
           <h2 style={{ fontSize: '1.5rem', marginBottom: '0.5rem' }}>{username}</h2>
           <p style={{ color: 'var(--text-secondary)', marginBottom: '1rem' }}>{email}</p>
-          <Badge variant="primary" style={{ marginBottom: '1.5rem' }}>Level {stats?.level || 1} Developer</Badge>
+          <Badge variant="primary" style={{ marginBottom: '1.5rem' }}>{t('level')} {stats?.level || 1} {t('developer')}</Badge>
           
           <div style={{ width: '100%', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-              <span style={{ color: 'var(--text-secondary)' }}>Total XP</span>
+              <span style={{ color: 'var(--text-secondary)' }}>{t('totalXp')}</span>
               <span style={{ fontWeight: 'bold' }}>{stats?.totalXp || 0}</span>
             </div>
             <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-              <span style={{ color: 'var(--text-secondary)' }}>Current Streak</span>
-              <span style={{ fontWeight: 'bold', color: 'var(--accent-warning)' }}>{stats?.currentStreak || 0} Days</span>
+              <span style={{ color: 'var(--text-secondary)' }}>{t('currentStreak')}</span>
+              <span style={{ fontWeight: 'bold', color: 'var(--accent-warning)' }}>{stats?.currentStreak || 0} {t('days')}</span>
             </div>
           </div>
         </Card>
@@ -83,11 +87,11 @@ export default function ProfileClientView({
         <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
           <section>
             <h3 style={{ fontSize: '1.5rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-              <Award size={24} color="var(--accent-warning)" /> Certificates
+              <Award size={24} color="var(--accent-warning)" /> {t('certificates')}
             </h3>
             {certificates.length === 0 ? (
               <Card>
-                <p style={{ color: 'var(--text-secondary)' }}>No certificates earned yet. Complete a course to earn one!</p>
+                <p style={{ color: 'var(--text-secondary)' }}>{t('noCertificates')}</p>
               </Card>
             ) : (
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
@@ -96,7 +100,7 @@ export default function ProfileClientView({
                     <div>
                       <h4 style={{ fontSize: '1.1rem', marginBottom: '0.25rem' }}>{cert.course.title}</h4>
                       <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem' }}>
-                        Issued: {new Date(cert.issuedAt).toLocaleDateString()} · Score: {cert.finalScore}%
+                        {t('issued')}: {new Date(cert.issuedAt).toLocaleDateString(language)} · {t('score')}: {cert.finalScore}%
                       </p>
                     </div>
                     <Button 
@@ -105,7 +109,7 @@ export default function ProfileClientView({
                       disabled={downloadingCertId === cert.id}
                     >
                       <Download size={18} style={{ marginRight: '0.5rem' }} />
-                      {downloadingCertId === cert.id ? '...' : 'Download'}
+                      {downloadingCertId === cert.id ? '...' : t('download')}
                     </Button>
                   </Card>
                 ))}
@@ -115,15 +119,15 @@ export default function ProfileClientView({
 
           <section>
             <h3 style={{ fontSize: '1.5rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-              <Shield size={24} color="var(--accent-success)" /> Security
+              <Shield size={24} color="var(--accent-success)" /> {t('security')}
             </h3>
             <Card>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                 <div>
-                  <p style={{ fontWeight: 'bold', marginBottom: '0.25rem' }}>Password</p>
-                  <p style={{ color: 'var(--text-secondary)', fontSize: '0.875rem' }}>Last changed 30 days ago</p>
+                  <p style={{ fontWeight: 'bold', marginBottom: '0.25rem' }}>{t('passwordLabel')}</p>
+                  <p style={{ color: 'var(--text-secondary)', fontSize: '0.875rem' }}>{t('lastChanged30')}</p>
                 </div>
-                <Button variant="secondary">Change Password</Button>
+                <Button variant="secondary">{t('changePassword')}</Button>
               </div>
             </Card>
           </section>

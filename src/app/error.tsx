@@ -5,6 +5,8 @@ import Link from 'next/link';
 import Button from '@/components/ui/Button';
 import Card from '@/components/ui/Card';
 import { AlertTriangle, RefreshCw, Home } from 'lucide-react';
+import { useLanguageStore } from '@/store/useLanguageStore';
+import { useTranslation } from '@/lib/translations';
 
 export default function ErrorBoundary({
   error,
@@ -13,6 +15,9 @@ export default function ErrorBoundary({
   error: Error & { digest?: string };
   reset: () => void;
 }) {
+  const language = useLanguageStore((state) => state.language);
+  const t = useTranslation(language);
+
   useEffect(() => {
     console.error('Unhandled app error caught by ErrorBoundary:', error);
   }, [error]);
@@ -24,18 +29,18 @@ export default function ErrorBoundary({
           <AlertTriangle size={36} color="var(--accent-danger)" />
         </div>
         <h2 style={{ fontSize: '1.75rem', fontWeight: 800, marginBottom: '0.5rem' }}>
-          Something Went Wrong
+          {t('errorTitle')}
         </h2>
         <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem', lineHeight: 1.6, marginBottom: '2rem' }}>
-          An unexpected error occurred while loading this view. You can retry loading or return to the main dashboard.
+          {t('errorDesc')}
         </p>
         <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center' }}>
           <Button variant="primary" onClick={() => reset()} style={{ gap: '0.5rem' }}>
-            <RefreshCw size={16} /> Try Again
+            <RefreshCw size={16} /> {t('tryAgain')}
           </Button>
           <Link href="/dashboard">
             <Button variant="secondary" style={{ gap: '0.5rem' }}>
-              <Home size={16} /> Go to Dashboard
+              <Home size={16} /> {t('goToDashboard')}
             </Button>
           </Link>
         </div>
