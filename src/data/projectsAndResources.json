@@ -1,0 +1,257 @@
+[
+  {
+    "id": "python",
+    "name": "Python",
+    "icon": "🐍",
+    "projects": [
+      { "title": "CLI Unit Converter", "level": "beginner", "goal": "Convert length, weight, and temperature from the terminal.", "concepts": ["I/O", "functions", "conditionals", "loops"], "steps": ["Define conversion functions", "Prompt user for category and value", "Validate numeric input", "Print formatted result in a loop"], "hints": ["Use try/except ValueError", "Store conversion factors in a dict"] },
+      { "title": "Password Generator & Strength Checker", "level": "beginner", "goal": "Generate strong random passwords and score existing ones.", "concepts": ["secrets module", "strings", "lists", "regex"], "steps": ["Pick character sets", "Generate with secrets.choice", "Score length and variety", "Display improvement tips"], "hints": ["Prefer secrets over random for security", "Check uppercase, lowercase, digits, symbols"] },
+      { "title": "Expense Tracker (CSV/JSON)", "level": "intermediate", "goal": "Log daily expenses and print monthly category summaries.", "concepts": ["file I/O", "json/csv", "datetime", "dictionaries"], "steps": ["Design expense record schema", "Add/list/delete CLI commands", "Persist to JSON file", "Aggregate totals per category"], "hints": ["Use pathlib.Path", "Use collections.defaultdict(float)"] },
+      { "title": "OOP Library Management System", "level": "intermediate", "goal": "Manage books, members, and loans using classes.", "concepts": ["classes", "encapsulation", "composition", "ABC"], "steps": ["Create Book and Member classes", "Create Library composing both", "Implement borrow/return rules", "Save and reload state"], "hints": ["Raise custom exceptions on unavailable books", "Use @property for validation"] },
+      { "title": "Async Web Scraper & Price Alert", "level": "advanced", "goal": "Fetch multiple pages concurrently and detect price drops.", "concepts": ["asyncio", "concurrency", "HTTP", "SQLite"], "steps": ["Write async fetch coroutine", "Throttle with Semaphore", "Store price history in SQLite", "Trigger alert on threshold"], "hints": ["Respect robots.txt and rate limits", "Use asyncio.gather"] },
+      { "title": "FastAPI Task Manager REST API", "level": "advanced", "goal": "Build a documented REST API with auth and tests.", "concepts": ["REST", "Pydantic", "JWT", "pytest"], "steps": ["Define models and schemas", "Add CRUD endpoints", "Protect routes with JWT", "Write pytest suite"], "hints": ["Use dependency injection for current user", "Test with TestClient"] }
+    ],
+    "resources": [
+      { "title": "Python Official Documentation", "url": "https://docs.python.org/3/", "type": "docs" },
+      { "title": "The Python Tutorial", "url": "https://docs.python.org/3/tutorial/", "type": "docs" },
+      { "title": "Automate the Boring Stuff with Python", "url": "https://automatetheboringstuff.com/", "type": "free" },
+      { "title": "CS50's Introduction to Programming with Python", "url": "https://cs50.harvard.edu/python/", "type": "free" }
+    ]
+  },
+  {
+    "id": "javascript",
+    "name": "JavaScript",
+    "icon": "🟨",
+    "projects": [
+      { "title": "Interactive Quiz App", "level": "beginner", "goal": "Display multiple-choice questions, track score, and show results.", "concepts": ["DOM", "events", "arrays", "state"], "steps": ["Store questions in an array", "Render current question", "Handle click selection", "Show final score and restart button"], "hints": ["Use addEventListener", "Toggle disabled state after answering"] },
+      { "title": "Pomodoro Focus Timer", "level": "beginner", "goal": "Run configurable work/break countdown sessions.", "concepts": ["setInterval", "clearInterval", "DOM updates"], "steps": ["Create start/pause/reset controls", "Format mm:ss display", "Switch between work and break", "Persist session count in localStorage"], "hints": ["Clear existing interval before starting a new one"] },
+      { "title": "Kanban Task Board", "level": "intermediate", "goal": "Manage tasks across Todo, Doing, and Done columns.", "concepts": ["drag & drop", "localStorage", "JSON"], "steps": ["Render columns from state", "Add create/edit/delete task modals", "Enable HTML5 drag-and-drop", "Sync state to localStorage"], "hints": ["Store tasks by unique id with Date.now() or crypto.randomUUID()"] },
+      { "title": "Weather Dashboard", "level": "intermediate", "goal": "Fetch and display forecast data with offline caching.", "concepts": ["fetch", "async/await", "promises", "error handling"], "steps": ["Build city search form", "Fetch JSON forecast", "Handle loading and error states", "Cache last result locally"], "hints": ["Always check response.ok before parsing JSON"] },
+      { "title": "Markdown Live Editor", "level": "advanced", "goal": "Split-pane markdown editor with instant sanitized preview.", "concepts": ["parsing", "regex", "XSS sanitization", "debounce"], "steps": ["Build split textarea/preview layout", "Parse headings, lists, links, code", "Escape unsafe HTML", "Add .md export button"], "hints": ["Sanitize HTML to avoid XSS", "Use Blob + URL.createObjectURL to download"] },
+      { "title": "Real-Time Collaborative Whiteboard", "level": "advanced", "goal": "Draw on HTML5 Canvas and sync strokes via WebSockets.", "concepts": ["Canvas API", "WebSockets", "throttling"], "steps": ["Capture pointer events on canvas", "Render strokes smoothly", "Broadcast stroke deltas", "Replay strokes for new peers"], "hints": ["Throttle pointermove events to save bandwidth"] }
+    ],
+    "resources": [
+      { "title": "MDN JavaScript Guide", "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide", "type": "docs" },
+      { "title": "Eloquent JavaScript (Free Book)", "url": "https://eloquentjavascript.net/", "type": "free" },
+      { "title": "The Modern JavaScript Tutorial", "url": "https://javascript.info/", "type": "free" }
+    ]
+  },
+  {
+    "id": "typescript",
+    "name": "TypeScript",
+    "icon": "🔷",
+    "projects": [
+      { "title": "Typed Budget Calculator", "level": "beginner", "goal": "Track income and expenses with strict TypeScript types.", "concepts": ["interfaces", "type aliases", "unions"], "steps": ["Define Transaction union type", "Compute totals with reduce", "Reject negative amounts", "Print formatted summary"], "hints": ["Enable strict: true in tsconfig.json"] },
+      { "title": "CLI Todo Store", "level": "beginner", "goal": "Add, filter, and complete todos with typed commands.", "concepts": ["enums", "generics", "readonly"], "steps": ["Model Todo status union", "Write pure state update functions", "Filter by status", "Format output table"], "hints": ["Use ReadonlyArray<Todo> to avoid mutation"] },
+      { "title": "Schema Validator Utility", "level": "intermediate", "goal": "Build a mini runtime validator with inferred types.", "concepts": ["type guards", "generics", "mapped types"], "steps": ["Write string/number/boolean guards", "Compose object schema validators", "Collect descriptive errors", "Infer output type"], "hints": ["Use `value is T` return predicates"] },
+      { "title": "Generic State Store", "level": "intermediate", "goal": "Implement a tiny typed pub/sub state manager.", "concepts": ["generics", "closures", "observer pattern"], "steps": ["Define Store<T> interface", "Add getState/setState/subscribe", "Return unsubscribe callbacks", "Write unit tests"], "hints": ["Shallow-compare or pass updater functions"] },
+      { "title": "Typed Event Bus & Plugin System", "level": "advanced", "goal": "Route strongly typed events across decoupled modules.", "concepts": ["keyof", "conditional types", "composition"], "steps": ["Map event names to payload types", "Constrain on() and emit()", "Support once() listeners", "Add plugin registration"], "hints": ["Use `<K extends keyof Events>`"] },
+      { "title": "End-to-End Typed API Client", "level": "advanced", "goal": "Generate safe HTTP client methods from route contracts.", "concepts": ["template literal types", "AbortController", "retries"], "steps": ["Define RouteMap type", "Implement generic request<T>", "Add timeout and retry logic", "Return discriminated Result<T, E>"], "hints": ["Model errors explicitly as `{ ok: false; error: string }`"] }
+    ],
+    "resources": [
+      { "title": "TypeScript Handbook", "url": "https://www.typescriptlang.org/docs/handbook/intro.html", "type": "docs" },
+      { "title": "TypeScript Playground", "url": "https://www.typescriptlang.org/play", "type": "free" },
+      { "title": "Total TypeScript Tutorials", "url": "https://www.totaltypescript.com/tutorials", "type": "free" }
+    ]
+  },
+  {
+    "id": "java",
+    "name": "Java",
+    "icon": "☕",
+    "projects": [
+      { "title": "Number Guessing Game", "level": "beginner", "goal": "Build a console game with difficulty levels and high scores.", "concepts": ["Scanner", "loops", "conditionals", "Random"], "steps": ["Generate target number", "Read and validate guesses", "Count attempts", "Offer replay loop"], "hints": ["Use try/catch for InputMismatchException"] },
+      { "title": "Student Gradebook", "level": "beginner", "goal": "Calculate averages, min/max, and letter grades.", "concepts": ["ArrayList", "methods", "formatting"], "steps": ["Store grades in ArrayList", "Compute stats", "Map numeric score to grade", "Print summary report"], "hints": ["Watch out for integer division"] },
+      { "title": "OOP Bank Account System", "level": "intermediate", "goal": "Model checking/savings accounts with inheritance and interfaces.", "concepts": ["abstract classes", "interfaces", "encapsulation", "polymorphism"], "steps": ["Create Account abstract class", "Implement Savings and Checking", "Add Transferable interface", "Prevent overdrafts"], "hints": ["Throw custom InsufficientFundsException"] },
+      { "title": "File-Based Contact Book", "level": "intermediate", "goal": "CRUD contacts persisted cleanly to disk.", "concepts": ["NIO Files", "Streams API", "HashMap"], "steps": ["Design Contact record", "Implement search with Streams", "Persist as CSV", "Reload on startup"], "hints": ["Use Java `record` for immutable data"] },
+      { "title": "Multi-Threaded Log Analyzer", "level": "advanced", "goal": "Parse large log files in parallel and count error codes.", "concepts": ["ExecutorService", "ConcurrentHashMap", "completable futures"], "steps": ["Split files into chunks", "Submit worker tasks", "Merge counts safely", "Benchmark vs single thread"], "hints": ["Always call executor.shutdown()"] },
+      { "title": "Spring Boot REST API", "level": "advanced", "goal": "Build a layered CRUD API with validation and tests.", "concepts": ["Spring Boot", "DI", "JPA", "JUnit"], "steps": ["Create Entity and Repository", "Write Service layer", "Expose Controller endpoints", "Test with MockMvc"], "hints": ["Use DTOs instead of exposing entities directly"] }
+    ],
+    "resources": [
+      { "title": "Java SE Documentation", "url": "https://docs.oracle.com/en/java/", "type": "docs" },
+      { "title": "Dev.java Official Tutorials", "url": "https://dev.java/learn/", "type": "docs" },
+      { "title": "MOOC.fi Java Programming", "url": "https://java-programming.mooc.fi/", "type": "free" }
+    ]
+  },
+  {
+    "id": "cpp",
+    "name": "C++",
+    "icon": "⚙️",
+    "projects": [
+      { "title": "Console Calculator & History", "level": "beginner", "goal": "Evaluate basic expressions and keep recent history.", "concepts": ["iostream", "vector", "functions", "switch"], "steps": ["Read operands and operator", "Handle divide-by-zero", "Push results to std::vector", "Allow printing history"], "hints": ["Check std::cin.fail() on bad input"] },
+      { "title": "Tic-Tac-Toe Engine", "level": "beginner", "goal": "Two-player terminal game with win/draw detection.", "concepts": ["arrays", "references", "loops"], "steps": ["Represent 3x3 board", "Validate moves", "Check rows/cols/diagonals", "Switch turns cleanly"], "hints": ["Pass board by `const` reference for read-only helpers"] },
+      { "title": "RAII Smart Inventory Manager", "level": "intermediate", "goal": "Manage items using classes, smart pointers, and file I/O.", "concepts": ["RAII", "unique_ptr", "STL", "fstream"], "steps": ["Create Item class with constructors", "Store with std::vector<std::unique_ptr<Item>>", "Save/load file", "Sort by price/name"], "hints": ["Use `std::sort` with a lambda comparator"] },
+      { "title": "Polymorphic Shape Renderer", "level": "intermediate", "goal": "Compute area/perimeter for shapes via pure virtual interfaces.", "concepts": ["inheritance", "virtual", "override", "abstract classes"], "steps": ["Define Shape interface with `= 0`", "Implement Circle/Rect/Triangle", "Store polymorphic pointers", "Include virtual destructor"], "hints": ["Always declare `virtual ~Shape() = default;`"] },
+      { "title": "Custom Memory Pool Allocator", "level": "advanced", "goal": "Pre-allocate a block and serve fast fixed-size allocations.", "concepts": ["pointers", "alignment", "templates", "benchmarking"], "steps": ["Allocate raw aligned buffer", "Maintain free list", "Implement allocate/deallocate", "Benchmark vs new/delete"], "hints": ["Guard against double-free in debug builds"] },
+      { "title": "Multi-Threaded HTTP Static Server", "level": "advanced", "goal": "Serve local HTML/CSS files concurrently over sockets.", "concepts": ["sockets", "std::thread", "mutex", "HTTP"], "steps": ["Bind and listen socket", "Parse GET path safely", "Prevent path traversal", "Dispatch to worker pool"], "hints": ["Reject paths containing `..`"] }
+    ],
+    "resources": [
+      { "title": "cppreference.com", "url": "https://en.cppreference.com/", "type": "docs" },
+      { "title": "Learn C++ (Free Book)", "url": "https://www.learncpp.com/", "type": "free" },
+      { "title": "C++ Core Guidelines", "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines", "type": "docs" }
+    ]
+  },
+  {
+    "id": "c-language",
+    "name": "C",
+    "icon": "🇨",
+    "projects": [
+      { "title": "Temperature & Unit Table", "level": "beginner", "goal": "Print formatted conversion tables from CLI arguments.", "concepts": ["printf", "loops", "functions", "argc/argv"], "steps": ["Parse start/end/step", "Compute conversions", "Align table columns", "Validate argument count"], "hints": ["Use strtod instead of atof for error checking"] },
+      { "title": "Word & Line Counter (mini wc)", "level": "beginner", "goal": "Count lines, words, and bytes in any text file.", "concepts": ["FILE*", "fgetc", "state flags"], "steps": ["Open file safely", "Track inside-word boolean", "Increment counters", "Close file and print totals"], "hints": ["Always check fopen() for NULL"] },
+      { "title": "Dynamic Array Library", "level": "intermediate", "goal": "Implement a reusable growable int array with header/source split.", "concepts": ["malloc/realloc/free", "structs", "opaque pointers"], "steps": ["Declare API in .h", "Double capacity on push", "Handle bounds checks", "Provide destroy function"], "hints": ["Assign realloc() to a temp pointer first"] },
+      { "title": "Simulated OOP Vtable Logger", "level": "intermediate", "goal": "Swap console and file loggers using struct function pointers.", "concepts": ["function pointers", "structs", "composition"], "steps": ["Define Logger interface struct", "Implement ConsoleLogger and FileLogger", "Write unified log() dispatcher", "Test swapping at runtime"], "hints": ["Pass `void* ctx` for instance state"] },
+      { "title": "Mini Hash Map", "level": "advanced", "goal": "Build a string-keyed hash table with chaining and resizing.", "concepts": ["hashing", "linked lists", "memory management"], "steps": ["Implement FNV-1a hash", "Handle collisions via buckets", "Resize at load factor > 0.75", "Free every node cleanly"], "hints": ["Test with AddressSanitizer (`-fsanitize=address`)"] },
+      { "title": "Minimal Unix Shell", "level": "advanced", "goal": "Read commands, tokenize args, and run external programs.", "concepts": ["fork/exec/wait", "parsing", "signals"], "steps": ["Display prompt loop", "Parse tokens", "Handle built-in `cd` and `exit`", "Spawn child processes"], "hints": ["Handle empty lines and EOF (Ctrl+D)"] }
+    ],
+    "resources": [
+      { "title": "cppreference C Documentation", "url": "https://en.cppreference.com/w/c", "type": "docs" },
+      { "title": "Beej's Guide to C Programming", "url": "https://beej.us/guide/bgc/", "type": "free" },
+      { "title": "GNU C Manual", "url": "https://www.gnu.org/software/gnu-c-manual/", "type": "docs" }
+    ]
+  },
+  {
+    "id": "golang",
+    "name": "Go",
+    "icon": "🐹",
+    "projects": [
+      { "title": "CLI Flag-Based Greeter", "level": "beginner", "goal": "Parse flags and print formatted greetings.", "concepts": ["flag", "fmt", "functions", "error returns"], "steps": ["Define flags", "Validate non-empty name", "Support repeat count", "Handle errors explicitly"], "hints": ["Use `if err != nil` immediately"] },
+      { "title": "JSON Config Validator", "level": "beginner", "goal": "Read a JSON config file and verify required fields.", "concepts": ["encoding/json", "structs", "tags", "os"], "steps": ["Define Config struct with tags", "Unmarshal file bytes", "Validate ranges", "Report clear error messages"], "hints": ["Use pointer fields to distinguish missing vs zero"] },
+      { "title": "REST Notes API (net/http)", "level": "intermediate", "goal": "Build a JSON CRUD API using only Go's standard library.", "concepts": ["net/http", "interfaces", "sync.Mutex"], "steps": ["Define Store interface", "Implement in-memory store", "Add HTTP handlers", "Write httptest unit tests"], "hints": ["Use `http.NewServeMux()` method patterns in Go 1.22+"] },
+      { "title": "Concurrent URL Health Checker", "level": "intermediate", "goal": "Ping multiple URLs in parallel with timeouts.", "concepts": ["goroutines", "channels", "WaitGroup", "context"], "steps": ["Launch worker pool", "Use context.WithTimeout", "Collect results on channel", "Print latency summary"], "hints": ["Always close response.Body"] },
+      { "title": "Worker Pool Job Queue", "level": "advanced", "goal": "Process background jobs with graceful shutdown.", "concepts": ["select", "signals", "graceful shutdown"], "steps": ["Create buffered job channel", "Handle SIGINT/SIGTERM", "Drain pending jobs", "Log completion metrics"], "hints": ["Use `signal.NotifyContext`"] },
+      { "title": "Structured Reverse Proxy", "level": "advanced", "goal": "Forward HTTP requests with rate limiting and logging.", "concepts": ["httputil", "middleware", "slog"], "steps": ["Wrap ReverseProxy", "Add per-IP limiter", "Log latency with slog", "Add health endpoint"], "hints": ["Compose handlers via middleware functions"] }
+    ],
+    "resources": [
+      { "title": "Go Official Documentation", "url": "https://go.dev/doc/", "type": "docs" },
+      { "title": "A Tour of Go", "url": "https://go.dev/tour/", "type": "free" },
+      { "title": "Go by Example", "url": "https://gobyexample.com/", "type": "free" }
+    ]
+  },
+  {
+    "id": "rust",
+    "name": "Rust",
+    "icon": "🦀",
+    "projects": [
+      { "title": "CLI Guessing Game", "level": "beginner", "goal": "Interactive number guessing game with safe input parsing.", "concepts": ["ownership", "match", "Result", "loops"], "steps": ["Read line into String", "Parse to u32 with match", "Compare using Ordering", "Loop until correct"], "hints": ["Use `let guess: u32 = match ...`"] },
+      { "title": "Mini grep Clone", "level": "beginner", "goal": "Search a file for lines matching a query string.", "concepts": ["slices", "iterators", "std::fs"], "steps": ["Parse args", "Read file contents", "Filter matching lines", "Print with line numbers"], "hints": ["Return `Result<(), Box<dyn Error>>` from run()"] },
+      { "title": "Trait-Based Calculator", "level": "intermediate", "goal": "Extend operations cleanly using Rust traits and enums.", "concepts": ["enums", "traits", "impl", "generics"], "steps": ["Define Operation trait", "Implement Add/Sub/Mul/Div", "Handle division by zero via Result", "Add unit tests"], "hints": ["Avoid unwrap() in library functions"] },
+      { "title": "JSON Task Tracker", "level": "intermediate", "goal": "Persist tasks with serde and derive macros.", "concepts": ["struct", "derive", "serde", "Option"], "steps": ["Define Task struct", "Serialize/deserialize JSON", "Implement add/done/list", "Handle missing file gracefully"], "hints": ["Use `#[derive(Serialize, Deserialize)]`"] },
+      { "title": "Multi-Threaded Word Counter", "level": "advanced", "goal": "Count words across files using threads and channels.", "concepts": ["Arc", "Mutex", "mpsc", "lifetimes"], "steps": ["Share work queue safely", "Spawn worker threads", "Merge HashMaps", "Verify zero data races"], "hints": ["Clone Arc handles before `move ||`"] },
+      { "title": "Async Key-Value Server", "level": "advanced", "goal": "Build a simple TCP key-value store with async Tokio.", "concepts": ["async/await", "Tokio", "protocol parsing"], "steps": ["Accept TCP connections", "Parse GET/SET/DEL commands", "Protect store with RwLock", "Handle disconnect cleanly"], "hints": ["Keep lock guards short across `.await` points"] }
+    ],
+    "resources": [
+      { "title": "The Rust Programming Language Book", "url": "https://doc.rust-lang.org/book/", "type": "docs" },
+      { "title": "Rust by Example", "url": "https://doc.rust-lang.org/rust-by-example/", "type": "free" },
+      { "title": "Rustlings Exercises", "url": "https://github.com/rust-lang/rustlings", "type": "free" }
+    ]
+  },
+  {
+    "id": "kotlin",
+    "name": "Kotlin",
+    "icon": "🟣",
+    "projects": [
+      { "title": "CLI Habit Tracker", "level": "beginner", "goal": "Log daily habits and compute completion streaks.", "concepts": ["data class", "collections", "null safety"], "steps": ["Define Habit data class", "Add check-in command", "Count streak days", "Print summary"], "hints": ["Use `?.` and `?:` instead of `!!`"] },
+      { "title": "Tip & Split Calculator", "level": "beginner", "goal": "Calculate bill splits with rounding options.", "concepts": ["functions", "default args", "when"], "steps": ["Accept bill, tip %, people", "Handle invalid counts", "Format currency", "Add round-up toggle"], "hints": ["Use default parameter values"] },
+      { "title": "Plugin Architecture with Delegation", "level": "intermediate", "goal": "Compose behaviors using Kotlin `by` delegation.", "concepts": ["interfaces", "delegation", "composition"], "steps": ["Define Logger/Storage interfaces", "Implement concrete classes", "Compose via `by`", "Swap mocks in tests"], "hints": ["Prefer delegation over deep inheritance"] },
+      { "title": "Sealed Class Result API Client", "level": "intermediate", "goal": "Model loading/success/error states exhaustively.", "concepts": ["sealed class", "coroutines", "when"], "steps": ["Define sealed interface UiState", "Simulate async fetch", "Handle all branches in when", "Add retry helper"], "hints": ["Compiler enforces exhaustive `when`"] },
+      { "title": "Coroutine Pipeline Processor", "level": "advanced", "goal": "Transform streaming items concurrently with Flow.", "concepts": ["Flow", "coroutines", "cancellation"], "steps": ["Emit items from Flow", "Apply map/filter/debounce", "Handle errors with catch", "Collect safely"], "hints": ["Respect structured concurrency scopes"] },
+      { "title": "Android Notes App (Offline-First)", "level": "advanced", "goal": "CRUD notes locally with search and categories.", "concepts": ["Room", "StateFlow", "MVVM"], "steps": ["Define Note entity & DAO", "Build Repository", "Expose StateFlow in ViewModel", "Connect UI"], "hints": ["Keep UI stateless and observe StateFlow"] }
+    ],
+    "resources": [
+      { "title": "Kotlin Official Docs", "url": "https://kotlinlang.org/docs/home.html", "type": "docs" },
+      { "title": "Kotlin Koans", "url": "https://play.kotlinlang.org/koans/", "type": "free" },
+      { "title": "Android Developers Kotlin Basics", "url": "https://developer.android.com/courses", "type": "free" }
+    ]
+  },
+  {
+    "id": "swift",
+    "name": "Swift",
+    "icon": "🍎",
+    "projects": [
+      { "title": "CLI Unit Converter", "level": "beginner", "goal": "Convert temperatures and distances safely.", "concepts": ["optionals", "guard", "enums"], "steps": ["Define Unit enum", "Parse input safely", "Use switch for formulas", "Print result"], "hints": ["Use `guard let` for early exit"] },
+      { "title": "Word Frequency Counter", "level": "beginner", "goal": "Count words in a sentence and rank top 10.", "concepts": ["dictionaries", "closures", "sorting"], "steps": ["Split and lowercase text", "Tally counts in Dictionary", "Sort descending", "Print top entries"], "hints": ["Use `dict[word, default: 0] += 1`"] },
+      { "title": "Protocol-Oriented Task Store", "level": "intermediate", "goal": "Decouple persistence using Swift protocols and structs.", "concepts": ["protocols", "structs", "generics"], "steps": ["Define TaskStore protocol", "Implement InMemoryStore", "Add FileStore", "Write unit tests"], "hints": ["Prefer structs for immutable value models"] },
+      { "title": "SwiftUI Habit Tracker", "level": "intermediate", "goal": "Track daily habits with progress rings.", "concepts": ["SwiftUI", "@State", "Codable"], "steps": ["Create Habit model", "Build list view", "Toggle completion", "Persist with Codable"], "hints": ["Conform models to Identifiable"] },
+      { "title": "Async Image Cache Loader", "level": "advanced", "goal": "Load and cache images concurrently with actors.", "concepts": ["async/await", "actor", "URLSession"], "steps": ["Create ImageCache actor", "Check memory cache first", "Fetch with URLSession", "Cancel obsolete tasks"], "hints": ["Actors protect mutable cache state"] },
+      { "title": "Offline Flashcard Study App", "level": "advanced", "goal": "Spaced-repetition flashcards with local persistence.", "concepts": ["MVVM", "Codable", "scheduling"], "steps": ["Model Card and review interval", "Build flip animation", "Schedule next review date", "Save deck locally"], "hints": ["Keep review logic in a pure testable type"] }
+    ],
+    "resources": [
+      { "title": "The Swift Programming Language", "url": "https://docs.swift.org/swift-book/", "type": "docs" },
+      { "title": "SwiftUI Tutorials (Apple)", "url": "https://developer.apple.com/tutorials/swiftui", "type": "docs" },
+      { "title": "Hacking with Swift (100 Days)", "url": "https://www.hackingwithswift.com/100", "type": "free" }
+    ]
+  },
+  {
+    "id": "ruby",
+    "name": "Ruby",
+    "icon": "💎",
+    "projects": [
+      { "title": "CLI Flashcard Quiz", "level": "beginner", "goal": "Quiz yourself from a YAML/JSON card list.", "concepts": ["hashes", "arrays", "blocks", "I/O"], "steps": ["Load cards", "Shuffle order", "Check answers", "Print score"], "hints": ["Use `.strip.downcase` when comparing"] },
+      { "title": "Text Statistics Reporter", "level": "beginner", "goal": "Count words, sentences, and top keywords.", "concepts": ["enumerable", "regex", "files"], "steps": ["Read file", "Scan words", "Group with tally", "Display top 10"], "hints": ["Ruby's `Array#tally` makes counting a one-liner"] },
+      { "title": "OOP Book Catalog with Mixins", "level": "intermediate", "goal": "Use modules/mixins for searchable and printable items.", "concepts": ["classes", "modules", "attr_reader", "duck typing"], "steps": ["Create Searchable module", "Include in Book and Author", "Implement filter method", "Add tests"], "hints": ["Use `include` for instance methods"] },
+      { "title": "Static Blog Generator", "level": "intermediate", "goal": "Convert Markdown posts to styled HTML pages.", "concepts": ["ERB templates", "FileUtils", "parsing"], "steps": ["Read frontmatter and body", "Render with ERB", "Write index page", "Copy assets"], "hints": ["Use `Dir.glob` to discover posts"] },
+      { "title": "Sinatra JSON API", "level": "advanced", "goal": "Expose CRUD endpoints with lightweight routing.", "concepts": ["HTTP", "JSON", "middleware", "RSpec"], "steps": ["Define REST routes", "Validate payloads", "Return proper status codes", "Test with Rack::Test"], "hints": ["Keep validation in a dedicated service class"] },
+      { "title": "Rails Bookmark Manager", "level": "advanced", "goal": "Save, tag, and search bookmarks with auth.", "concepts": ["Rails MVC", "ActiveRecord", "migrations"], "steps": ["Generate Bookmark and Tag models", "Add tagging join table", "Add search scope", "Write request specs"], "hints": ["Index foreign keys and search columns"] }
+    ],
+    "resources": [
+      { "title": "Ruby Official Documentation", "url": "https://www.ruby-lang.org/en/documentation/", "type": "docs" },
+      { "title": "The Odin Project (Ruby)", "url": "https://www.theodinproject.com/paths/full-stack-ruby-on-rails", "type": "free" },
+      { "title": "Ruby Guides", "url": "https://www.rubyguides.com/", "type": "free" }
+    ]
+  },
+  {
+    "id": "php",
+    "name": "PHP",
+    "icon": "🐘",
+    "projects": [
+      { "title": "Contact Form Validator", "level": "beginner", "goal": "Validate and sanitize form fields safely.", "concepts": ["POST", "filter_var", "htmlspecialchars"], "steps": ["Render form", "Validate email/name/message", "Escape output", "Display field errors"], "hints": ["Never echo raw user input"] },
+      { "title": "JSON Quote API", "level": "beginner", "goal": "Serve random programming quotes as JSON.", "concepts": ["arrays", "json_encode", "headers"], "steps": ["Set Content-Type header", "Pick random quote", "Support category query param", "Return JSON"], "hints": ["Validate query params with an allowlist"] },
+      { "title": "OOP Invoice Generator", "level": "intermediate", "goal": "Model invoices, line items, and tax rules using interfaces.", "concepts": ["classes", "interfaces", "traits", "typed properties"], "steps": ["Create LineItem class", "Create TaxStrategy interface", "Compose in Invoice", "Compute totals"], "hints": ["Use `strict_types=1` at the top of files"] },
+      { "title": "PDO Notes App (Prepared Statements)", "level": "intermediate", "goal": "CRUD notes safely against SQLite/MySQL.", "concepts": ["PDO", "prepared statements", "sessions"], "steps": ["Connect via PDO", "Write CRUD queries with placeholders", "Add CSRF token", "Render escaped list"], "hints": ["Set `PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION`"] },
+      { "title": "PSR-4 Mini Router & MVC", "level": "advanced", "goal": "Build a clean autoloaded micro-framework.", "concepts": ["namespaces", "Composer", "front controller"], "steps": ["Configure composer autoload", "Map routes to controllers", "Add middleware pipeline", "Return JSON/HTML responses"], "hints": ["Isolate request/response objects"] },
+      { "title": "Laravel Task Tracker", "level": "advanced", "goal": "Full-stack task app with Eloquent, policies, and tests.", "concepts": ["Laravel", "Eloquent", "policies", "PHPUnit"], "steps": ["Create migrations & models", "Add authorization policies", "Build CRUD controllers", "Write feature tests"], "hints": ["Use FormRequest classes for validation"] }
+    ],
+    "resources": [
+      { "title": "PHP Manual", "url": "https://www.php.net/manual/en/", "type": "docs" },
+      { "title": "PHP: The Right Way", "url": "https://phptherightway.com/", "type": "free" },
+      { "title": "Laravel Official Docs", "url": "https://laravel.com/docs", "type": "docs" }
+    ]
+  },
+  {
+    "id": "elixir",
+    "name": "Elixir",
+    "icon": "💧",
+    "projects": [
+      { "title": "Pipeline Text Analyzer", "level": "beginner", "goal": "Process text cleanly with `|>` pipelines.", "concepts": ["pattern matching", "Enum", "pipes"], "steps": ["Normalize whitespace", "Split into words", "Count frequencies", "Print top results"], "hints": ["Use `Enum.frequencies/1`"] },
+      { "title": "CLI Todo List (Immutable)", "level": "beginner", "goal": "Manage todos purely with recursion and structs.", "concepts": ["defstruct", "recursion", "immutable state"], "steps": ["Define Todo struct", "Write add/complete/list functions", "Loop passing updated list", "Save to file"], "hints": ["Avoid mutating state; return new lists"] },
+      { "title": "Protocol-Based Serializer", "level": "intermediate", "goal": "Serialize different structs using `defprotocol`.", "concepts": ["protocols", "behaviours", "polymorphism"], "steps": ["Define Serializable protocol", "Implement for two structs", "Handle fallback", "Add ExUnit tests"], "hints": ["Protocols dispatch on data type"] },
+      { "title": "GenServer Rate Limiter", "level": "intermediate", "goal": "Track per-user request counts inside a process.", "concepts": ["GenServer", "OTP", "messages"], "steps": ["Store buckets in state", "Handle check call", "Schedule periodic cleanup", "Test concurrency"], "hints": ["Use `Process.send_after/3` for ticks"] },
+      { "title": "Supervised Task Worker Pool", "level": "advanced", "goal": "Run fault-tolerant background jobs that restart on crash.", "concepts": ["Supervisor", "Task.Supervisor", "fault tolerance"], "steps": ["Add supervision tree", "Run isolated tasks", "Simulate crash", "Verify recovery"], "hints": ["Design for 'let it crash' isolation"] },
+      { "title": "Phoenix LiveView Dashboard", "level": "advanced", "goal": "Stream live metrics updates to the browser without heavy JS.", "concepts": ["Phoenix", "LiveView", "PubSub"], "steps": ["Generate LiveView route", "Subscribe to PubSub topic", "Push periodic stats", "Render live chart"], "hints": ["Keep process state minimal"] }
+    ],
+    "resources": [
+      { "title": "Elixir Official Guides", "url": "https://elixir-lang.org/getting-started/introduction.html", "type": "docs" },
+      { "title": "Elixir School (Free)", "url": "https://elixirschool.com/", "type": "free" },
+      { "title": "HexDocs Elixir Standard Library", "url": "https://hexdocs.pm/elixir/", "type": "docs" }
+    ]
+  },
+  {
+    "id": "ai-ml",
+    "name": "AI & Machine Learning",
+    "icon": "🤖",
+    "projects": [
+      { "title": "Spam Email Classifier (ML Basics)", "level": "beginner", "goal": "Classify messages as spam or ham using TF-IDF + Logistic Regression.", "concepts": ["train/test split", "TF-IDF", "precision/recall", "confusion matrix"], "steps": ["Load labeled dataset", "Split train/test", "Vectorize text with TF-IDF", "Train & evaluate F1 score"], "hints": ["Never fit the vectorizer on the test set"] },
+      { "title": "House Price Predictor", "level": "beginner", "goal": "Predict numeric prices and compare linear vs tree models.", "concepts": ["regression", "feature scaling", "RMSE", "cross-validation"], "steps": ["Clean missing values", "Encode categories", "Train baseline and RandomForest", "Compare RMSE"], "hints": ["Start with a simple baseline first"] },
+      { "title": "Digit Recognizer Neural Network (PyTorch)", "level": "intermediate", "goal": "Train a small CNN on MNIST handwritten digits.", "concepts": ["neural networks", "CNN", "backpropagation", "AdamW"], "steps": ["Load DataLoaders", "Define Conv -> ReLU -> Pool layers", "Write train/eval loop", "Inspect misclassified digits"], "hints": ["Call `optimizer.zero_grad()` each batch"] },
+      { "title": "Prompt Evaluation Harness", "level": "intermediate", "goal": "Systematically test zero-shot, few-shot, and CoT prompts.", "concepts": ["prompting", "structured output", "evaluation", "hallucination checks"], "steps": ["Create 20 test cases with expected output", "Run prompt variants", "Score format validity and accuracy", "Log regressions"], "hints": ["Use JSON schema constraints for reliable parsing"] },
+      { "title": "Local Offline RAG Assistant", "level": "advanced", "goal": "Answer questions strictly from your own Markdown docs with citations.", "concepts": ["chunking", "embeddings", "vector search", "grounding", "RAG"], "steps": ["Chunk Markdown with overlap", "Embed chunks locally", "Retrieve top-k by cosine similarity", "Generate cited answer"], "hints": ["Instruct the model to say 'I don't know' when context is missing"] },
+      { "title": "Bias & Safety Audit Dashboard", "level": "advanced", "goal": "Audit an ML/LLM pipeline for bias, PII leaks, and prompt injection.", "concepts": ["AI ethics", "fairness metrics", "PII redaction", "guardrails"], "steps": ["Measure accuracy per subgroup", "Scan prompts for PII", "Test adversarial injection cases", "Generate audit summary"], "hints": ["Document limitations and keep human review for high-stakes outputs"] }
+    ],
+    "resources": [
+      { "title": "PyTorch Official Docs & Tutorials", "url": "https://pytorch.org/tutorials/", "type": "docs" },
+      { "title": "scikit-learn User Guide", "url": "https://scikit-learn.org/stable/user_guide.html", "type": "docs" },
+      { "title": "Hugging Face Free Courses", "url": "https://huggingface.co/learn", "type": "free" },
+      { "title": "fast.ai Practical Deep Learning", "url": "https://course.fast.ai/", "type": "free" },
+      { "title": "Google Machine Learning Crash Course", "url": "https://developers.google.com/machine-learning/crash-course", "type": "free" }
+    ]
+  }
+]
