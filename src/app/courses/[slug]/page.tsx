@@ -5,9 +5,9 @@ import CourseDetailClientView from './CourseDetailClientView';
 export default async function CourseDetailPage({
   params,
 }: {
-  params: { slug: string } | Promise<{ slug: string }>;
+  params: Promise<{ slug: string }>;
 }) {
-  const resolvedParams = await Promise.resolve(params);
+  const resolvedParams = await params;
   const slug = resolvedParams.slug;
   const course = await getCourseWithModules(slug);
 
