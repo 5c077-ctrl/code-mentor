@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useMemo } from 'react';
 import Editor from '@monaco-editor/react';
 import Button from '@/components/ui/Button';
 
@@ -77,11 +77,16 @@ export default function CodeEditor({ initialCode, language }: CodeEditorProps) {
     return issues;
   };
 
-  const syntaxIssues = analyzeSyntax(code, language);
+  const syntaxIssues = useMemo(() => analyzeSyntax(code, language), [code, language]);
 
   const handleRunCode = async () => {
+    if (typeof navigator !== 'undefined' && !navigator.onLine) {
+      setOutput(t('onlineOnlyCodeExec'));
+      return;
+    }
+
     setIsRunning(true);
-    setOutput('Running...');
+    setOutput(t('running'));
 
     try {
       const res = await fetch('/api/run-code', {
@@ -92,12 +97,12 @@ export default function CodeEditor({ initialCode, language }: CodeEditorProps) {
 
       const data = await res.json();
       if (res.ok) {
-        setOutput(data.output || 'No output');
+        setOutput(data.output || t('noOutput'));
       } else {
-        setOutput(`Error: ${data.error}`);
+        setOutput(`${t('errorPrefix')}: ${data.error}`);
       }
     } catch (err) {
-      setOutput('Failed to execute code.');
+      setOutput(t('failedToExecute'));
     } finally {
       setIsRunning(false);
     }
@@ -154,7 +159,7 @@ export default function CodeEditor({ initialCode, language }: CodeEditorProps) {
         }}>
           {syntaxIssues.map((issue, idx) => (
             <div key={idx} style={{ fontSize: '0.85rem', color: '#fca5a5', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-              <span style={{ fontWeight: 700 }}>⚠️ Syntax Notification {issue.line ? `(Line ${issue.line})` : ''}:</span>
+              <span style={{ fontWeight: 700 }}>⚠️ {t('syntaxNotification')} {issue.line ? `(${t('line')} ${issue.line})` : ''}:</span>
               <span>{issue.message}</span>
               {issue.suggestion && (
                 <span style={{ color: '#93c5fd', fontStyle: 'italic', marginLeft: 'auto' }}>👉 {issue.suggestion}</span>
@@ -174,7 +179,7 @@ export default function CodeEditor({ initialCode, language }: CodeEditorProps) {
           alignItems: 'center',
           gap: '0.5rem',
         }}>
-          <span>✅ Real-Time Syntax Validation: No typos or unmatched brackets detected.</span>
+          <span>✅ {t('syntaxOk')}</span>
         </div>
       )}
 

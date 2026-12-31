@@ -4,6 +4,8 @@ import { useState, useEffect } from 'react';
 import Button from '@/components/ui/Button';
 import ReactMarkdown from 'react-markdown';
 import { Save, Edit3, Eye, Copy, Check } from 'lucide-react';
+import { useLanguageStore } from '@/store/useLanguageStore';
+import { useTranslation } from '@/lib/translations';
 
 interface NotesPanelProps {
   lessonId: string;
@@ -16,6 +18,8 @@ export default function NotesPanel({ lessonId, lessonTitle }: NotesPanelProps) {
   const [isSaving, setIsSaving] = useState(false);
   const [saveMessage, setSaveMessage] = useState('');
   const [copied, setCopied] = useState(false);
+  const language = useLanguageStore((state) => state.language);
+  const t = useTranslation(language);
 
   useEffect(() => {
     async function loadNote() {
@@ -44,13 +48,13 @@ export default function NotesPanel({ lessonId, lessonTitle }: NotesPanelProps) {
         body: JSON.stringify({ lessonId, content: noteContent }),
       });
       if (res.ok) {
-        setSaveMessage('Note saved!');
+        setSaveMessage(t('noteSaved'));
         setTimeout(() => setSaveMessage(''), 3000);
       } else {
-        setSaveMessage('Failed to save.');
+        setSaveMessage(t('noteSaveFailed'));
       }
     } catch (err) {
-      setSaveMessage('Error saving note.');
+      setSaveMessage(t('noteSaveError'));
     } finally {
       setIsSaving(false);
     }
@@ -67,7 +71,7 @@ export default function NotesPanel({ lessonId, lessonTitle }: NotesPanelProps) {
       {/* Header controls */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         <h3 style={{ fontSize: '1rem', fontWeight: 600, color: 'var(--text-primary)' }}>
-          My Notes — {lessonTitle}
+          {t('myNotes')} — {lessonTitle}
         </h3>
         <div style={{ display: 'flex', gap: '0.5rem' }}>
           <Button
@@ -76,7 +80,7 @@ export default function NotesPanel({ lessonId, lessonTitle }: NotesPanelProps) {
             onClick={() => setIsEditing(!isEditing)}
           >
             {isEditing ? <Eye size={16} /> : <Edit3 size={16} />}
-            {isEditing ? 'Preview' : 'Edit'}
+            {isEditing ? t('preview') : t('edit')}
           </Button>
           {noteContent && (
             <Button
@@ -85,7 +89,7 @@ export default function NotesPanel({ lessonId, lessonTitle }: NotesPanelProps) {
               onClick={handleCopy}
             >
               {copied ? <Check size={16} color="#10b981" /> : <Copy size={16} />}
-              {copied ? 'Copied' : 'Copy'}
+              {copied ? t('copied') : t('copy')}
             </Button>
           )}
         </div>
@@ -97,7 +101,7 @@ export default function NotesPanel({ lessonId, lessonTitle }: NotesPanelProps) {
           <textarea
             value={noteContent}
             onChange={(e) => setNoteContent(e.target.value)}
-            placeholder="Type your study notes here... (Markdown formatting supported, e.g. **bold**, # heading, - list items)"
+            placeholder={t('notesPlaceholder')}
             style={{
               width: '100%',
               height: '100%',
@@ -130,7 +134,7 @@ export default function NotesPanel({ lessonId, lessonTitle }: NotesPanelProps) {
             {noteContent.trim() ? (
               <ReactMarkdown>{noteContent}</ReactMarkdown>
             ) : (
-              <p style={{ color: 'var(--text-tertiary)', fontStyle: 'italic' }}>No notes written yet. Click 'Edit' to start writing notes!</p>
+              <p style={{ color: 'var(--text-tertiary)', fontStyle: 'italic' }}>{t('noNotesYet')}</p>
             )}
           </div>
         )}
@@ -138,12 +142,12 @@ export default function NotesPanel({ lessonId, lessonTitle }: NotesPanelProps) {
 
       {/* Footer Save Button & Status */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-        <span style={{ fontSize: '0.85rem', color: saveMessage.includes('saved') ? '#10b981' : 'var(--text-tertiary)' }}>
-          {saveMessage || `${noteContent.length} characters`}
+        <span style={{ fontSize: '0.85rem', color: saveMessage === t('noteSaved') ? '#10b981' : 'var(--text-tertiary)' }}>
+          {saveMessage || `${noteContent.length} ${t('characters')}`}
         </span>
         <Button onClick={handleSave} disabled={isSaving} variant="primary" style={{ gap: '0.35rem' }}>
           <Save size={16} />
-          {isSaving ? 'Saving...' : 'Save Notes'}
+          {isSaving ? t('saving') : t('saveNotes')}
         </Button>
       </div>
     </div>

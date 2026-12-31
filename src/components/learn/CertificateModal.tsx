@@ -1,9 +1,13 @@
+'use client';
+
 import { useState } from 'react';
 import Card from '@/components/ui/Card';
 import Button from '@/components/ui/Button';
 import { Award, Download, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import confetti from 'canvas-confetti';
+import { useLanguageStore } from '@/store/useLanguageStore';
+import { useTranslation } from '@/lib/translations';
 
 interface CertificateModalProps {
   isOpen: boolean;
@@ -14,6 +18,8 @@ interface CertificateModalProps {
 
 export default function CertificateModal({ isOpen, onClose, courseId, courseTitle }: CertificateModalProps) {
   const [isDownloading, setIsDownloading] = useState(false);
+  const language = useLanguageStore((state) => state.language);
+  const t = useTranslation(language);
 
   const handleDownload = async () => {
     setIsDownloading(true);
@@ -37,7 +43,7 @@ export default function CertificateModal({ isOpen, onClose, courseId, courseTitl
       window.URL.revokeObjectURL(url);
     } catch (error) {
       console.error(error);
-      alert('Failed to download certificate. Make sure you have fully completed the course.');
+      alert(t('downloadCertFailed'));
     } finally {
       setIsDownloading(false);
     }
@@ -92,14 +98,14 @@ export default function CertificateModal({ isOpen, onClose, courseId, courseTitl
                 <Award size={40} color="var(--accent-warning)" />
               </div>
               
-              <h2 style={{ fontSize: '2rem', marginBottom: '0.5rem' }}>Course Completed!</h2>
+              <h2 style={{ fontSize: '2rem', marginBottom: '0.5rem' }}>{t('courseCompleted')}</h2>
               <p style={{ color: 'var(--text-secondary)', marginBottom: '2rem', lineHeight: 1.6 }}>
-                Congratulations on finishing <strong>{courseTitle}</strong>. You've earned a certificate of completion!
+                <strong>{courseTitle}</strong> — {t('courseCompletedDesc')}
               </p>
               
               <Button size="lg" fullWidth onClick={handleDownload} disabled={isDownloading}>
                 <Download size={20} />
-                {isDownloading ? 'Generating PDF...' : 'Download Certificate'}
+                {isDownloading ? t('generatingPdf') : t('downloadCertificate')}
               </Button>
             </Card>
           </motion.div>

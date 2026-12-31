@@ -4,7 +4,9 @@ import { useState } from 'react';
 import ReactMarkdown from 'react-markdown';
 import Button from '@/components/ui/Button';
 import Badge from '@/components/ui/Badge';
-import { Copy, Download, Check, BookOpen, Sparkles, Code } from 'lucide-react';
+import { Copy, Download, Check, Sparkles, Code } from 'lucide-react';
+import { useLanguageStore } from '@/store/useLanguageStore';
+import { useTranslation } from '@/lib/translations';
 
 interface CourseNotesPanelProps {
   courseTitle: string;
@@ -20,6 +22,8 @@ export default function CourseNotesPanel({
   xpReward,
 }: CourseNotesPanelProps) {
   const [copied, setCopied] = useState(false);
+  const language = useLanguageStore((state) => state.language);
+  const t = useTranslation(language);
 
   // Extract code snippets from markdown for quick reference
   const codeBlocks: string[] = [];
@@ -55,7 +59,7 @@ export default function CourseNotesPanel({
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingBottom: '0.75rem', borderBottom: '1px solid var(--glass-border)' }}>
         <div>
           <span style={{ fontSize: '0.8rem', color: 'var(--text-tertiary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
-            {courseTitle} Reference Notes
+            {courseTitle} {t('referenceNotes')}
           </span>
           <h3 style={{ fontSize: '1.1rem', fontWeight: 700, color: 'var(--text-primary)', marginTop: '0.15rem' }}>
             {lessonTitle}
@@ -72,14 +76,14 @@ export default function CourseNotesPanel({
           onClick={handleCopy}
         >
           {copied ? <Check size={15} color="#10b981" /> : <Copy size={15} />}
-          {copied ? 'Copied!' : 'Copy Notes'}
+          {copied ? t('copied') : t('copyNotes')}
         </Button>
         <Button
           variant="secondary"
           style={{ flex: 1, padding: '0.45rem', fontSize: '0.85rem', gap: '0.35rem', justifyContent: 'center' }}
           onClick={handleDownload}
         >
-          <Download size={15} /> Download .md
+          <Download size={15} /> {t('downloadMd')}
         </Button>
       </div>
 
@@ -87,7 +91,7 @@ export default function CourseNotesPanel({
       {codeBlocks.length > 0 && (
         <div style={{ background: 'rgba(30, 41, 59, 0.5)', borderRadius: '10px', padding: '0.85rem', border: '1px solid var(--glass-border)' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', marginBottom: '0.5rem', color: 'var(--accent-primary)', fontWeight: 600, fontSize: '0.85rem' }}>
-            <Code size={16} /> Quick Code Cheatsheet ({codeBlocks.length} snippet{codeBlocks.length > 1 ? 's' : ''})
+            <Code size={16} /> {t('quickCheatsheet')} ({codeBlocks.length})
           </div>
           {codeBlocks.slice(0, 3).map((snippet, idx) => (
             <pre
@@ -112,7 +116,7 @@ export default function CourseNotesPanel({
       {/* Full Lesson Notes Markdown */}
       <div style={{ flex: 1, color: 'var(--text-secondary)', lineHeight: 1.6, fontSize: '0.925rem' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', marginBottom: '0.75rem', color: 'var(--text-primary)', fontWeight: 600 }}>
-          <Sparkles size={16} color="#f59e0b" /> Course Material & Explanations
+          <Sparkles size={16} color="#f59e0b" /> {t('courseMaterial')}
         </div>
         <ReactMarkdown>{contentMarkdown}</ReactMarkdown>
       </div>
