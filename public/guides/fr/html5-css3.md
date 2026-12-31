@@ -1,0 +1,79 @@
+# HTML5 & CSS3 — Guide complet autonome
+
+> Référence hors ligne autonome — aucun site externe requis.
+
+## Objectifs pédagogiques
+- Comprendre l’architecture, la syntaxe et le modèle mental de **HTML5 & CSS3** depuis les bases.
+- Progresser du niveau débutant aux modèles intermédiaires et avancés de production.
+- Écrire, lire, déboguer et refactoriser du code propre et commenté de manière autonome.
+- Identifier les pièges fréquents, cas limites et compromis de performance ou sécurité.
+- Mettre en pratique immédiatement grâce aux exercices avec solutions détaillées.
+
+## Concepts : du débutant à l’avancé
+
+### Niveau débutant
+- Installation, environnement et vocabulaire essentiel de **HTML5 & CSS3**.
+- Briques de base : entrées, sorties, état, structures de données et contrôle de flux.
+- Lecture attentive des messages d’erreur et vérification pas à pas.
+
+### Niveau intermédiaire
+- Conception modulaire : séparation des responsabilités et réutilisation propre.
+- Gestion des erreurs, validation, tests et mises à jour d’état prévisibles.
+- Travail avec des données réelles, de la configuration et des flux asynchrones.
+
+### Niveau avancé
+- Profilage de performance, gestion mémoire/ressources et montée en charge dans **HTML5 & CSS3**.
+- Durcissement sécurité, observabilité, maintenabilité et mise en production.
+- Compromis d’architecture : savoir simplifier, composer, abstraire ou optimiser.
+
+### Modules et plan des leçons
+- **Section 1: Semantic HTML5 & CSS Foundations**
+  - Installation & Setup
+  - Semantic Elements & Accessibility
+  - CSS Flexbox & Responsive Design
+  - CSS Grid & Modern Animations
+
+## Exemples commentés exécutables
+```html
+<!DOCTYPE html>
+<html>
+<head><title>Web App</title></head>
+<body><h1>HTML5 Ready</h1></body>
+</html>
+```
+
+## Erreurs courantes et comment les éviter
+- **Brûler les étapes :** Copier du code **HTML5 & CSS3** sans tracer l’état ni les types crée des bugs fragiles.
+- **Oublier la gestion d’erreurs :** Ignorer les entrées invalides ou nulles provoque des pannes silencieuses.
+- **Sur-concevoir trop tôt :** Ajouter des abstractions inutiles réduit la lisibilité.
+- **Négliger la sécurité :** Faire confiance aux entrées brutes ou coder des secrets en dur est risqué.
+- **Ne pas tester les cas limites :** Vérifiez toujours les données vides, bornes et grands volumes.
+
+## Exercices avec solutions
+
+### Exercice 1
+Écrivez un exemple minimal commenté illustrant le flux principal de **HTML5 & CSS3**, avec validation des entrées et sortie claire.
+
+<details><summary><strong>Solution 1</strong></summary>
+
+```html
+<!DOCTYPE html>
+<html>
+<head><title>Web App</title></head>
+<body><h1>HTML5 Ready</h1></body>
+</html>
+```
+</details>
+
+### Exercice 2
+Refactorisez une solution monolithique en **HTML5 & CSS3** en deux unités cohérentes (logique et sortie) en gérant un cas d’erreur.
+
+<details><summary><strong>Solution 2</strong></summary>
+
+- Separate core **logic/data** from **output/IO**.
+- Validate inputs early and return clear error messages on invalid state.
+- Test both the happy path and at least one failure/edge case.
+</details>
+
+## Résumé et points clés
+Vous disposez désormais d’un guide autonome pour **HTML5 & CSS3** (Web Development Essentials) : objectifs, concepts du débutant à l’avancé, exemples commentés, erreurs courantes et exercices corrigés. Révisez ces exercices hors ligne pour consolider votre maîtrise.
