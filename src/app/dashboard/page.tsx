@@ -26,7 +26,7 @@ export default function DashboardPage() {
             <Zap size={14} style={{ marginRight: '4px' }} /> {user?.currentStreak || 0} {t('dayStreak')}
           </Badge>
           <Badge variant="primary">
-            Level {user?.level || 1}
+            {t('level')} {user?.level || 1}
           </Badge>
         </div>
       </header>
